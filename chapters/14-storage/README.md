@@ -2,6 +2,8 @@
 
 **Book:** printed page 1769 · **Competency checklist:** printed page 2653.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **1892A**. Cheat Sheet and answers on **1892B**.
+
 ## Connect device and mount evidence
 
 Follow the chapter’s read-only device, mount, and usage checks in a full VM. If you complete the write exercise, use only the disposable disk or image the chapter directs you to identify.

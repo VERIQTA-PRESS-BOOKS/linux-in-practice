@@ -2,6 +2,8 @@
 
 **Book:** printed page 860 · **Competency checklist:** printed page 2639.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **979A**. Cheat Sheet and answers on **979B**.
+
 ## Separate a result from an error
 
 Run the chapter’s search and count practice on logs/service.log. Match the severity field after the timestamp. Inspect the matching lines before adding `wc -l`.

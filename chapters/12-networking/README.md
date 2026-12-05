@@ -2,6 +2,8 @@
 
 **Book:** printed page 1516 · **Competency checklist:** printed page 2649.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **1642A**. Cheat Sheet and answers on **1642B**.
+
 ## Identify a listener
 
 Use your own VM for the chapter’s local address, routing, and TCP listener checks. Record the local destination address and port of a service you are authorized to inspect.

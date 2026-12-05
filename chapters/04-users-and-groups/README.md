@@ -2,6 +2,8 @@
 
 **Book:** printed page 465 · **Competency checklist:** printed page 2633.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **598A**. Cheat Sheet and answers on **598B**.
+
 ## Observe a fresh session
 
 In the disposable guest, follow the chapter exercise to verify effective identity and group membership. Compare configured membership with a new lab session after the exercise’s authorized group change.

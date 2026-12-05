@@ -2,6 +2,8 @@
 
 **Book:** printed page 255 · **Competency checklist:** printed page 2629.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **342A**. Cheat Sheet and answers on **342B**.
+
 ## Compare paths
 
 Use your workspace from Chapter 1. Reach its project directory once by its full path and once from the workspace using the relative name project. Run pwd at the end of each route.

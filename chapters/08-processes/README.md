@@ -2,6 +2,8 @@
 
 **Book:** printed page 980 · **Competency checklist:** printed page 2641.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **1103A**. Cheat Sheet and answers on **1103B**.
+
 ## Track a process you started
 
 Use the chapter’s owned background-process exercise. Record the PID and owner, inspect the process, and stop only that process using the chapter’s graceful termination step.

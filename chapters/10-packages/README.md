@@ -2,6 +2,8 @@
 
 **Book:** printed page 1245 · **Competency checklist:** printed page 2645.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **1372A**. Cheat Sheet and answers on **1372B**.
+
 ## Compare installed and available packages
 
 Record the actual distribution and use the approved package branch. On Ubuntu, use the chapter’s installed-package and repository-candidate queries for Bash.

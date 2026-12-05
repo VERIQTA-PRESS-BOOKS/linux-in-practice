@@ -2,6 +2,8 @@
 
 **Book:** printed page 1893 · **Competency checklist:** printed page 2655.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **2021A**. Cheat Sheet and answers on **2021B**.
+
 ## Read a baseline and interval
 
 Use the chapter’s load, memory, and interval observations in the lab VM. Record the time of each check and select one reason why a brief snapshot might differ from a sustained reading.

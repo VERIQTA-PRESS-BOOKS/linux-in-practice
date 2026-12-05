@@ -2,6 +2,8 @@
 
 **Book:** printed page 738 · **Competency checklist:** printed page 2637.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **859A**. Cheat Sheet and answers on **859B**.
+
 ## Inspect matching lines
 
 Use logs/service.log for the chapter’s text drills. Each line starts with a timestamp. Match `ERROR` in the severity field and read the surrounding lines.

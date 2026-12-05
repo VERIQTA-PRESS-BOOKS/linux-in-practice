@@ -2,6 +2,8 @@
 
 **Book:** printed page 2375 · **Competency checklist:** printed page 2664.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **2506A**. Cheat Sheet and answers on **2506B**.
+
 ## Preserve legitimate access
 
 Use only your authorized disposable guest for the chapter’s hardening exercise. Record the expected service access and recovery route before making changes. Verify the allowed path from an authorized session afterward.

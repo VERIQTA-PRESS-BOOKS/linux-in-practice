@@ -2,11 +2,13 @@
 
 **Book:** printed page 2507 · **Competency checklist:** printed page 2666.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **2618A**. Cheat Sheet and answers on **2618B**.
+
 ## Make the capstone reproducible
 
-Use the book’s one-server project and an authorized client. Keep the lab record and use the companion scorecard after gathering evidence.
+Use the book’s one-server project and an authorized client. Keep a private lab record and fill in the scorecard with references to evidence from your own run.
 
-**Companion resource:** [assessments/capstone.md](../../assessments/capstone.md).
+[Capstone instructions and rubric](../../assessments/capstone.md) · [Fillable scorecard](../../assessments/capstone-scorecard.md) · [Sample submission](../../assessments/capstone-example.md)
 
 ## Verify the Ubuntu web service
 

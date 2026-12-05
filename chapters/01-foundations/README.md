@@ -2,6 +2,8 @@
 
 **Book:** printed page 169 · **Competency checklist:** printed page 2627.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **254A**. Cheat Sheet and answers on **254B**.
+
 ## Identify your session
 
 Run the opening chapter checks one at a time in your Ubuntu guest. Record the effective account, host, and working directory, then look up the machine option in the installed help for uname.

@@ -2,6 +2,8 @@
 
 **Book:** printed page 1643 · **Competency checklist:** printed page 2651.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **1768A**. Cheat Sheet and answers on **1768B**.
+
 ## Verify an authorized remote transfer
 
 Follow the book’s SSH procedure for two authorized lab endpoints. Establish the server’s expected host key separately. Transfer the sample file and compare the received copy.

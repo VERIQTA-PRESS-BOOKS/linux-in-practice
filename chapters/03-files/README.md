@@ -2,6 +2,8 @@
 
 **Book:** printed page 343 · **Competency checklist:** printed page 2631.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **464A**. Cheat Sheet and answers on **464B**.
+
 ## Compare a copy and a link
 
 In your private scratch workspace, use the book to copy project/config/app.conf and create a symbolic link to it. Rename the original inside that scratch workspace after recording the initial state.

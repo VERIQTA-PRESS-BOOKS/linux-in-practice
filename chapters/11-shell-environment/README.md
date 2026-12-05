@@ -2,6 +2,8 @@
 
 **Book:** printed page 1373 · **Competency checklist:** printed page 2647.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **1515A**. Cheat Sheet and answers on **1515B**.
+
 ## Observe inheritance
 
 In an ordinary Bash lab shell, select a harmless variable name. Compare what a child shell observes before and after you export it. Use the book’s lookup examples to explain how the shell finds a command.

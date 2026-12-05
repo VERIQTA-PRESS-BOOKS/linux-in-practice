@@ -2,6 +2,8 @@
 
 **Book:** printed page 599 · **Competency checklist:** printed page 2635.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **737A**. Cheat Sheet and answers on **737B**.
+
 ## Prove a permission rule
 
 Use a private copy of project/config/app.conf and two test accounts in the disposable guest. Check the directory path as well as the file mode before using the chapter’s permission exercise.

@@ -2,6 +2,8 @@
 
 **Book:** printed page 2133 · **Competency checklist:** printed page 2660.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **2251A**. Cheat Sheet and answers on **2251B**.
+
 ## Exercise both exit paths
 
 Use the companion health-check script on your local lab service. Read the script first and syntax-check it. Compare the response when the expected endpoint is healthy and when the disposable service is stopped.

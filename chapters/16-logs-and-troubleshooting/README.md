@@ -2,6 +2,8 @@
 
 **Book:** printed page 2022 · **Competency checklist:** printed page 2657.
 
+**Chapter Review Edition:** Knowledge Check and Final Practice on **2132A**. Cheat Sheet and answers on **2132B**.
+
 ## Trace a time-bounded symptom
 
 Start with logs/service.log to practice choosing relevant lines. Then use the authorized lab unit and the chapter’s journal filters for actual service evidence.
