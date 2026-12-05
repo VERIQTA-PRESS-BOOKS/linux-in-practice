@@ -9,6 +9,22 @@ Use an authorized, disposable Ubuntu Server **24.04 LTS** guest with a recovery 
 
 Rocky Linux 9 is a comparison route. It was outside the prior Ubuntu walkthrough. For that route, choose the correct Rocky Linux 9 Minimal installer: [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
 
+## Install Ubuntu Server in a new VM
+
+1. Choose a hypervisor that supports your guest architecture. Create a disposable Linux VM with 2 virtual CPUs, 4 GiB of RAM, a 25 GiB virtual system disk, a private or NAT network, and a working console. Attach the matching Ubuntu Server ISO. Keep host folders and physical disks disconnected.
+2. Boot from the ISO. Choose the language and keyboard. Keep the default network setup if it receives an address. If the installer offers an update, continue with the supplied installer for the matching lab baseline. Select Ubuntu Server and use guided storage on the VM's empty virtual disk. Verify its size before accepting the write.
+3. Create an ordinary administrator named `veriqta` and a lab hostname such as `linux-lab`. Select **Install OpenSSH server** for the later remote administration labs. Keep SSH off public interfaces. Finish, reboot, and detach the installer ISO when prompted.
+4. Sign in at the VM console. Run the checks below. Compare the reported release and guest architecture to your selected image. Verify administrative access before taking a clean snapshot.
+
+```bash
+cat /etc/os-release
+uname -m
+whoami
+hostname
+ip -br address
+sudo -v
+```
+
 ## Copy the practice files
 
 Download the repository ZIP from GitHub’s **Code** menu or clone the repository into your guest. Open a shell in the repository root, then run:

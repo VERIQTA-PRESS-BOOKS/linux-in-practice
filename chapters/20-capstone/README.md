@@ -8,6 +8,28 @@ Use the book’s one-server project and an authorized client. Keep the lab recor
 
 **Companion resource:** [assessments/capstone.md](../../assessments/capstone.md).
 
+## Verify the Ubuntu web service
+
+Use these checkpoints with sections 20.21 and 20.33–20.37 on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
+
+```bash
+sudo chmod 751 /opt/veriqta-app
+sudo chmod 644 /opt/veriqta-app/index.html
+sudo -u www-data test -r /opt/veriqta-app/index.html
+```
+
+Enable the book's `veriqta-app` site once. Inspect `ls -l /etc/nginx/sites-enabled`. In this fresh, dedicated lab only, unlink Ubuntu's enabled `default` symlink if present. The original configuration stays in `sites-available` for recovery.
+
+```bash
+if [ -L /etc/nginx/sites-enabled/default ]; then
+    sudo unlink /etc/nginx/sites-enabled/default
+fi
+sudo nginx -t && sudo systemctl reload nginx
+curl -fsS http://127.0.0.1/ | grep -F 'Linux Server Is Working'
+```
+
+If the immediate request sees the old page, repeat it after the reload settles. A blank check or HTTP error means the web gate is still open. Inspect the enabled symlinks and `/var/log/nginx/error.log`. Repeat the content check from the intended client using the server's private lab address.
+
 ## Evidence to save
 
 - **Baseline and deploy a lab service:** Identify the server, account, configuration, and expected client response.
