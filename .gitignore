@@ -1,0 +1,5 @@
+*.tar.gz
+*.log.local
+lab-record.local.md
+.env
+id_ed25519*

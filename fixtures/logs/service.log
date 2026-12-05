@@ -1,0 +1,5 @@
+2026-01-01T08:00:00Z INFO service started
+2026-01-01T08:01:00Z ERROR request timed out
+2026-01-01T08:02:00Z INFO no error occurred during retry
+2026-01-01T08:03:00Z ERROR upstream response missing
+2026-01-01T08:04:00Z WARN client retried
