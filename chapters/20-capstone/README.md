@@ -30,6 +30,11 @@ curl -fsS http://127.0.0.1/ | grep -F 'Linux Server Is Working'
 
 If the immediate request sees the old page, repeat it after the reload settles. A blank check or HTTP error means the web gate is still open. Inspect the enabled symlinks and `/var/log/nginx/error.log`. Repeat the content check from the intended client using the server's private lab address.
 
+## Verify the remaining gates
+
+- Use the [remote access checklist](remote-access.md) to install the client public key, verify the server fingerprint, and check the transferred file.
+- Verify an actual scheduled run and a new archive before removing the temporary cron entry. Extract a chosen archive into a separate directory and compare its files against the originals.
+
 ## Evidence to save
 
 - **Baseline and deploy a lab service:** Identify the server, account, configuration, and expected client response.

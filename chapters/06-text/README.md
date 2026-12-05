@@ -4,7 +4,12 @@
 
 ## Inspect matching lines
 
-Use logs/service.log for the chapter’s text drills. Search for lines beginning with ERROR, count only those matches, and read the original surrounding lines.
+Use logs/service.log for the chapter’s text drills. Each line starts with a timestamp. Match `ERROR` in the severity field and read the surrounding lines.
+
+```bash
+grep -n '^[^ ]* ERROR ' logs/service.log
+grep -c '^[^ ]* ERROR ' logs/service.log
+```
 
 **Companion resource:** [logs/service.log](../../fixtures/logs/service.log).
 
@@ -18,6 +23,6 @@ Use logs/service.log for the chapter’s text drills. Search for lines beginning
 
 ## Worked check
 
-Two lines begin with ERROR. A line containing the words no error occurred is excluded.
+Lines 2 and 4 have severity `ERROR`. The `INFO` message containing “no error occurred” is excluded.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)

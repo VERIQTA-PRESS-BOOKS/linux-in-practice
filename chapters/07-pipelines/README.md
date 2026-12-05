@@ -4,7 +4,14 @@
 
 ## Separate a result from an error
 
-Run the chapter’s search and count practice on logs/service.log. Inspect matches before piping them into a count. Repeat the diagnosis with a missing path in your scratch workspace.
+Run the chapter’s search and count practice on logs/service.log. Match the severity field after the timestamp. Inspect the matching lines before adding `wc -l`.
+
+```bash
+grep '^[^ ]* ERROR ' logs/service.log
+grep '^[^ ]* ERROR ' logs/service.log | wc -l
+```
+
+Repeat the diagnosis with a missing path in your scratch workspace.
 
 **Companion resource:** [logs/service.log](../../fixtures/logs/service.log).
 
