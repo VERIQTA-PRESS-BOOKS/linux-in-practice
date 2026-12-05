@@ -33,7 +33,8 @@ If the immediate request sees the old page, repeat it after the reload settles. 
 ## Verify the remaining gates
 
 - Use the [remote access checklist](remote-access.md) to install the client public key, verify the server fingerprint, and check the transferred file.
-- Verify an actual scheduled run and a new archive before removing the temporary cron entry. Extract a chosen archive into a separate directory and compare its files against the originals.
+- Keep the temporary backup schedule through the reboot check. Confirm a scheduled run on the new boot, then edit root’s crontab and remove only the line added for this lab.
+- Extract a chosen archive into a new directory. Use `diff -r` to compare the restored application and configuration trees with the source. If you use `/tmp`, keep the verification result in your lab record. The temporary folder may disappear on reboot.
 
 ## Evidence to save
 

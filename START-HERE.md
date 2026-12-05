@@ -7,7 +7,7 @@ Use an authorized, disposable Ubuntu Server **24.04 LTS** guest with a recovery 
 - [Ubuntu 24.04 LTS amd64 release listing](https://releases.ubuntu.com/noble/)
 - [Ubuntu 24.04 LTS ARM64 release listing](https://cdimage.ubuntu.com/releases/noble/release/)
 
-Rocky Linux 9 is a comparison route. It was outside the prior Ubuntu walkthrough. For that route, choose the correct Rocky Linux 9 Minimal installer: [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
+Rocky Linux 9 is a comparison route. It has no runtime validation for this edition. For that route, choose the correct Rocky Linux 9 Minimal installer: [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
 
 ## Install Ubuntu Server in a new VM
 
@@ -27,7 +27,16 @@ sudo -v
 
 ## Copy the practice files
 
-Download the repository ZIP from GitHub’s **Code** menu or clone the repository into your guest. Open a shell in the repository root, then run:
+Choose one way to get the practice files. If Git is missing, run `sudo apt update` and `sudo apt install git` in the Ubuntu guest. Then clone and enter the repository.
+
+```bash
+git clone https://github.com/VERIQTA-PRESS-BOOKS/linux-in-practice.git
+cd linux-in-practice
+```
+
+If you downloaded the ZIP from GitHub’s **Code** menu, transfer it into the guest and extract it with `unzip`. Install `unzip` with APT if needed. Open a shell in the extracted directory that contains `tools/`.
+
+From the repository root, run:
 
 ```bash
 bash tools/start-lab.sh

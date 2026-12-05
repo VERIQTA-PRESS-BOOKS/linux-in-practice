@@ -2,6 +2,8 @@
 
 The book’s representative chapter walkthrough ran on Ubuntu 24.04.4 LTS, ARM64. It exercised shell context, permissions, units and logs, authorized SSH and SCP, disposable storage, cron, a separate restore, and a boot persistence check. It did not execute every printed example or validate the Rocky Linux route.
 
+A separate validation pass on a freshly provisioned Ubuntu 24.04.5 LTS ARM64 cloud-image VM covered representative checkpoints across the chapter sequence. It also checked the corrected capstone HTML response from a client, verified the expected host fingerprint and an SCP transfer, observed SSH and HTTP after activating the lab firewall, diagnosed a controlled service stop, and verified a scheduled backup and separate restore. The ISO installer screens and the complete command-by-command walkthrough remain outside this runtime result. Rocky Linux 9 has no runtime validation for this edition.
+
 Run the local fixture checks from the repository root:
 
 ```bash
