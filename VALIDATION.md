@@ -14,4 +14,4 @@ Run the local fixture checks from the repository root:
 bash tools/check-fixtures.sh
 ```
 
-This checks the scratch workspace, synthetic log results, an unchanged fixture copy, and a separate archive restore. It needs Bash and standard utilities. Tests require no administrative access, package installation, or network connection.
+This checks the scratch workspace, practice log results, an unchanged fixture copy, and a separate archive restore. It needs Bash and standard utilities. Tests require no administrative access, package installation, or network connection.

@@ -40,6 +40,6 @@ The first page in the Review column opens the chapter review. Follow its links t
 
 ## Use the book and repository together
 
-Open the chapter in the book first, then follow its companion guide. The guides identify the task, the matching fixture when one is provided, and the evidence to save. Sample logs and project files are synthetic. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
+Open the chapter in the book first, then follow its companion guide. The guides identify the task, the matching fixture when one is provided, and the evidence to save. Use the supplied logs and project files for practice. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
 
 For a fresh lab, use the setup instructions on printed page 73 and the Lab Guide on page 2619. Use the core assessment on page 2677 and the [assessment workflow](assessments/capstone.md) for the single-server capstone.

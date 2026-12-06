@@ -1,1 +1,1 @@
-Linux in Practice: synthetic file for the authorized transfer exercise.
+Linux in Practice: practice file for the authorized transfer exercise.
