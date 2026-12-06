@@ -3,8 +3,8 @@
 Set up one Ubuntu Server virtual machine (VM) before you open Chapter 1. Your **host** is the computer you already use. Your **guest** is the Ubuntu system you create inside it. The **VM console** is the window in your VM app that shows the guest’s screen.
 
 1. [Download Ubuntu Server](#download-ubuntu-server).
-2. Create your VM on [Windows](#windows-with-virtualbox), [macOS](#macos-with-utm), or [Linux](#linux-desktop-with-virtual-machine-manager). If someone already gave you a lab VM, [start there](#already-have-a-lab-server).
-3. [Install Ubuntu](#install-ubuntu-server-in-a-new-vm), [sign in and check your terminal](#sign-in-and-check-your-terminal), then [copy your practice files](#copy-the-practice-files).
+2. Create your VM on [Windows](#windows-with-virtualbox), [macOS](#macos-with-utm), or [Linux](#linux-desktop-with-virtual-machine-manager). If you prefer a cloud VM, follow the [AWS EC2 setup guide](AWS-LAB.md). If someone already gave you a lab VM, [start there](#already-have-a-lab-server).
+3. If you created a local VM, [install Ubuntu](#install-ubuntu-server-in-a-new-vm). Once your local or cloud machine is ready, [sign in and check your terminal](#sign-in-and-check-your-terminal), then [copy your practice files](#copy-the-practice-files).
 
 ## Download Ubuntu Server
 
@@ -26,7 +26,7 @@ Use 2 virtual CPUs, 4 GiB of memory, and a new 25 GiB virtual disk as starting v
 ### Windows with VirtualBox
 
 1. On Windows, open **Settings → System → About**. Under **System type**, look for an x64 or ARM-based processor. Choose the matching Ubuntu ISO above. If you have Windows on ARM, check [Oracle’s host support and limitations](https://docs.oracle.com/en/virtualization/virtualbox/7.2/user/installation.html) before installing. You can use an existing lab VM if this route is unavailable.
-2. Download the Windows installer from [VirtualBox Downloads](https://www.virtualbox.org/wiki/Downloads). Open it and follow the prompts. When it finishes, open **VirtualBox Manager**.
+2. On [VirtualBox Downloads](https://www.virtualbox.org/wiki/Downloads), look under **platform packages** and choose **Windows hosts** for an Intel or AMD PC. Download and open the Windows `.exe` installer. You only need the platform package for these steps. On Windows on ARM, choose the Windows ARM64 package only if Oracle lists support for your configuration. After installation, open **VirtualBox Manager**.
 3. Select **New**, name the VM `linux-lab`, and select the Ubuntu ISO under **ISO Image**. Choose Linux and the Ubuntu guest type if the app asks. Choose manual installation by clearing **Install OS Using Unattended Installation**, or by selecting **Skip Unattended Installation** if that is the option you see.
 4. Set the VM’s memory and CPUs. In the disk step, create a new virtual disk. Under **Settings → Network**, keep the first adapter attached to **NAT** for setup.
 5. Select the VM and choose **Start**. Type the rest of the commands in the Ubuntu console that opens. Continue at [Install Ubuntu Server](#install-ubuntu-server-in-a-new-vm).
