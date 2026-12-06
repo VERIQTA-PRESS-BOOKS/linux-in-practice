@@ -6,7 +6,7 @@
 
 ## Verify a separate restore
 
-Use the backup-source fixture and the chapter’s archive workflow. Restore into a new directory in your scratch workspace, then compare the restored files with their originals. Observe the chapter’s scheduled-run check separately.
+Use the backup-source practice files and the chapter’s archive workflow. Restore into a new directory in your scratch workspace, then compare the restored files with their originals. Observe the chapter’s scheduled-run check separately.
 
 **Companion resource:** [backup-source/](../../fixtures/backup-source/).
 

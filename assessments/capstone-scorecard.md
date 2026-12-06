@@ -34,7 +34,7 @@ Use local evidence IDs such as E01. Record missing evidence or the next step alo
 - [ ] Intended administrative access succeeds and a deliberately unauthorized file access is denied. Evidence IDs: ___
 - [ ] A controlled service failure is diagnosed, corrected, and verified by repeating the original check. Evidence IDs: ___
 - [ ] Required lab data is restored separately and compared with the expected contents. Evidence IDs: ___
-- [ ] No unresolved critical functional or safety defect remains. Submitted evidence comes from the learner’s actual runs. Evidence IDs: ___
+- [ ] No unresolved critical functional or safety defect remains. Use evidence from your own lab runs. Evidence IDs: ___
 
 ## Evidence entry
 

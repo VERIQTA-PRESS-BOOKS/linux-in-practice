@@ -6,7 +6,7 @@
 
 ## Track a process you started
 
-Use the chapter’s owned background-process exercise. Record the PID and owner, inspect the process, and stop only that process using the chapter’s graceful termination step.
+Start your own background process by following the chapter exercise. Record the PID and owner, inspect the process, and stop only that process using the chapter’s graceful termination step.
 
 ## Evidence to save
 

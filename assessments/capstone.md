@@ -32,7 +32,7 @@ Open Chapter 20 on printed page **2507**, the final practical examination on **2
 - [ ] Intended administrative access succeeds and a deliberately unauthorized file access is denied.
 - [ ] A controlled service failure is diagnosed, corrected, and verified by repeating the original check.
 - [ ] Required lab data is restored separately and compared with the expected contents.
-- [ ] No unresolved critical functional or safety defect remains. Submitted evidence comes from the learner’s actual runs.
+- [ ] No unresolved critical functional or safety defect remains. Use evidence from your own lab runs.
 
 Optional infrastructure extension: multi-host DNS and time services, database backup and recovery, trusted HTTPS, monitoring alerts, centralized logging, and configuration drift checks. Agree on the topology and acceptance checks before starting. The core score does not depend on these capabilities.
 

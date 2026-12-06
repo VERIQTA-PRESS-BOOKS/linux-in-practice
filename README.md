@@ -2,14 +2,14 @@
 
 **Official companion repository for _Linux in Practice_ by Ann Ogechi Felix, published by VERIQTA PRESS.**
 
-Use the book for the walkthroughs and the repository for practice inputs, verification, and your lab record. The chapter numbers and titles below follow the **20-chapter first edition**. Page numbers are the printed numbers in the downloadable PDF, where Chapter 1 starts on page 169.
+Follow the walkthroughs in your copy of *Linux in Practice*. Download your practice files here and use the lab record to save your results. Use the printed page numbers in the table below to find each chapter in the first edition.
 
 - [Start here](START-HERE.md)
 - [Record your lab evidence](templates/lab-record.md)
 - [Assess your Chapter 20 capstone](assessments/capstone.md)
 - [Copy the fillable capstone scorecard](assessments/capstone-scorecard.md)
 - [See a sample submission](assessments/capstone-example.md)
-- [See which checks were verified](VALIDATION.md)
+- [Choose your lab environment](VALIDATION.md)
 
 ## Find your chapter
 
@@ -40,6 +40,6 @@ The first page in the Review column opens the chapter review. Follow its links t
 
 ## Use the book and repository together
 
-Open the chapter in the book first, then follow its companion guide. The guides identify the task, the matching fixture when one is provided, and the evidence to save. Use the supplied logs and project files for practice. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
+Open your chapter, then use its companion guide to find your practice files and see what to record. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
 
 For a fresh lab, use the setup instructions on printed page 73 and the Lab Guide on page 2619. Use the core assessment on page 2677 and the [assessment workflow](assessments/capstone.md) for the single-server capstone.

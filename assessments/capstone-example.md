@@ -1,6 +1,6 @@
 # Sample Chapter 20 submission
 
-This is a fictional example of a completed [scorecard](capstone-scorecard.md). Use the format with evidence from your own lab. Times, aliases, and observations below are illustrative. No real system information is included.
+Use this completed [scorecard](capstone-scorecard.md) as a practice example. When you fill in your own scorecard, record the times, lab names, and results from your own runs.
 
 **Scope:** One disposable Ubuntu 24.04 server and one authorized client on a private lab network. Console recovery was available throughout the run. Times are in UTC.
 
@@ -43,6 +43,6 @@ This is a fictional example of a completed [scorecard](capstone-scorecard.md). U
 2. **Verified.** Intended access succeeded, and the unauthorized write was denied. E02 and E04.
 3. **Verified.** A controlled service failure was diagnosed and fixed. The original client check was repeated. E10.
 4. **Verified.** Both separately restored trees matched the source. E09.
-5. **Verified in this fictional example.** The evidence records describe checks on the assigned disposable lab and leave no open critical issue. In a real submission, attach sanitized proof from the actual run. E01–E11.
+5. **Verified in this practice example.** The evidence records describe checks on the assigned disposable lab and leave no open critical issue. In a real submission, attach sanitized proof from the actual run. E01–E11.
 
 **Example result:** Pass at 96/100 with all five gates verified. If E09 only showed that the archive could be listed, the restore gate would remain open and this outcome would be incomplete.
