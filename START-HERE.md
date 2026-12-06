@@ -1,29 +1,53 @@
 # Start here
 
-Use an authorized, disposable Ubuntu Server **24.04 LTS** guest with a recovery console for the full course. The installer links below take you to **24.04.5 LTS**. Use the installer for your guest architecture. Intel and AMD 64-bit guests use **amd64**, and Apple silicon or another ARM64 guest uses **arm64**. If you deliberately emulate a different architecture, match the image to the guest configuration.
+Set up one Ubuntu Server VM before you open Chapter 1. You’ll use the VM’s console to install Ubuntu and type your first commands.
 
-- [Ubuntu Server 24.04.5 LTS amd64 installer](https://releases.ubuntu.com/noble/ubuntu-24.04.5-live-server-amd64.iso)
-- [Ubuntu Server 24.04.5 LTS arm64 installer](https://cdimage.ubuntu.com/releases/noble/release/ubuntu-24.04.5-live-server-arm64.iso)
-- [Ubuntu 24.04 LTS amd64 release listing](https://releases.ubuntu.com/noble/)
-- [Ubuntu 24.04 LTS ARM64 release listing](https://cdimage.ubuntu.com/releases/noble/release/)
+## Download Ubuntu Server
 
-Rocky Linux 9 is a comparison route. Use Rocky Linux only where the exercise provides Rocky-specific steps. Follow Ubuntu Server for the full course. For that route, choose the correct Rocky Linux 9 Minimal installer: [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
+Use Ubuntu Server **24.04 LTS** for the full course. Download the **24.04.5 LTS** installer that matches the processor architecture configured for your VM.
+
+| Your VM uses | Download | What Ubuntu reports with `uname -m` |
+|---|---|---|
+| 64-bit Intel or AMD | [Ubuntu Server amd64 ISO](https://releases.ubuntu.com/noble/ubuntu-24.04.5-live-server-amd64.iso) | `x86_64` |
+| 64-bit ARM, including a VM on Apple silicon | [Ubuntu Server arm64 ISO](https://cdimage.ubuntu.com/ubuntu/releases/noble/release/ubuntu-24.04.5-live-server-arm64.iso) | `aarch64` |
+
+If you intentionally emulate a different processor, match the ISO to the guest architecture selected in your VM app. If a direct download moves, find the installer in the [amd64 release listing](https://releases.ubuntu.com/noble/) or the [ARM64 release listing](https://cdimage.ubuntu.com/ubuntu/releases/noble/release/).
+
+For optional Rocky Linux 9 exercises, choose the Rocky Linux 9 Minimal ISO for [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
 
 ## Install Ubuntu Server in a new VM
 
-1. Choose a hypervisor that supports your guest architecture. Create a disposable Linux VM with 2 virtual CPUs, 4 GiB of RAM, a 25 GiB virtual system disk, a private or NAT network, and a working console. Attach the matching Ubuntu Server ISO. Keep host folders and physical disks disconnected.
-2. Boot from the ISO. Choose the language and keyboard. Keep the default network setup if it receives an address. If the installer offers an update, continue with the supplied installer for the matching lab baseline. Select Ubuntu Server and use guided storage on the VM's empty virtual disk. Verify its size before accepting the write.
-3. Create an ordinary administrator named `veriqta` and a lab hostname such as `linux-lab`. Select **Install OpenSSH server** for the later remote administration labs. Keep SSH off public interfaces. Finish, reboot, and detach the installer ISO when prompted.
-4. Sign in at the VM console. Run the checks below. Compare the reported release and guest architecture to your selected image. Verify administrative access before taking a clean snapshot.
+1. **Create the VM.** In your virtualization app, create a Linux guest with 2 virtual CPUs, 4 GiB of RAM, and a new 25 GiB virtual disk. Use a NAT or private network that gives the VM internet access for installing packages. Leave shared host folders and physical disks disconnected. You'll add any separate client needed for a later lab when you reach that chapter.
+2. **Boot the installer.** In the VM settings, attach the ISO as the virtual CD/DVD or boot image. Start the VM and open its console window. Select the Ubuntu Server boot option when prompted. Click inside the console if the installer isn't receiving keyboard input.
+3. **Choose the installation settings.** Pick your language and keyboard layout. Choose Ubuntu Server and accept the network defaults if the VM received an address. Use guided storage on the new virtual disk. Before confirming, check that the selected disk is the empty virtual disk you created.
+4. **Create your account.** Set a hostname such as `linux-lab` and create a regular administrator account named `veriqta`. Choose a password you can enter with the keyboard layout you selected. Select **Install OpenSSH server** for later remote-access exercises. Keep SSH on the private lab network.
+5. **Finish and restart.** When the installer finishes, choose to reboot. If asked to remove the installation medium, eject the ISO in your VM app and continue. If you land back in the installer, detach the ISO and start the VM from its virtual disk.
+
+If you need help recognizing an installer screen, open the [Ubuntu Server installation guide](https://ubuntu.com/tutorials/install-ubuntu-server).
+
+## Sign in and check your terminal
+
+After boot, the VM console shows a text login prompt such as `linux-lab login:`. Type your username and press Enter. Type your password at the next prompt. The console hides the password while you type. Press Enter again.
+
+A prompt such as `veriqta@linux-lab:~$` means you are signed in and Bash is ready for a command. Type the lines below one at a time. Press Enter after each line.
 
 ```bash
-cat /etc/os-release
-uname -m
 whoami
 hostname
+pwd
+cat /etc/os-release
+uname -m
 ip -br address
 sudo -v
 ```
+
+- `whoami` and `hostname` should show the account and VM name you chose.
+- `pwd` should show your home directory, such as `/home/veriqta`.
+- In the release output, look for `VERSION_ID="24.04"`. Compare `uname -m` with the download table above.
+- `ip -br address` shows the VM’s interfaces. For internet access, look for a configured address on an interface besides `lo`.
+- `sudo -v` checks your administrative access. Enter your own account password if prompted. Expect the prompt to return without an error.
+
+Take a clean snapshot in your VM app if it supports snapshots. Save the VM name and your recovery point in the [lab record](templates/lab-record.md).
 
 ## Copy the practice files
 
@@ -46,4 +70,4 @@ The script prints a new scratch directory. Copy the printed path into your lab n
 
 Use an ordinary account. The starter script does not install packages, change services, or ask for administrative privileges. For storage, service, and firewall exercises, use the isolation and recovery steps in the corresponding chapter. Keep a known working access path before changing remote access.
 
-Proceed to the [chapter index](README.md#find-your-chapter) and use the [lab record](templates/lab-record.md) throughout the book.
+Once you can sign in, run the terminal checks, and open your practice workspace, start [Chapter 1 on printed page 169](chapters/01-foundations/README.md).
