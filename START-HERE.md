@@ -1,9 +1,9 @@
 # Start here
 
-Use an authorized, disposable Ubuntu Server **24.04 LTS** guest with a recovery console for the full course. The book's representative walkthrough used **24.04.4 LTS on ARM64**. Use the installer for your guest architecture. Intel and AMD 64-bit guests use **amd64**, and Apple silicon or another ARM64 guest uses **arm64**. If you deliberately emulate a different architecture, match the image to the guest configuration.
+Use an authorized, disposable Ubuntu Server **24.04 LTS** guest with a recovery console for the full course. The book's representative walkthrough used **24.04.5 LTS on ARM64**. Use the installer for your guest architecture. Intel and AMD 64-bit guests use **amd64**, and Apple silicon or another ARM64 guest uses **arm64**. If you deliberately emulate a different architecture, match the image to the guest configuration.
 
-- [Ubuntu Server 24.04.4 LTS amd64 installer](https://releases.ubuntu.com/noble/ubuntu-24.04.4-live-server-amd64.iso)
-- [Ubuntu Server 24.04.4 LTS arm64 installer](https://cdimage.ubuntu.com/releases/noble/release/ubuntu-24.04.4-live-server-arm64.iso)
+- [Ubuntu Server 24.04.5 LTS amd64 installer](https://releases.ubuntu.com/noble/ubuntu-24.04.5-live-server-amd64.iso)
+- [Ubuntu Server 24.04.5 LTS arm64 installer](https://cdimage.ubuntu.com/releases/noble/release/ubuntu-24.04.5-live-server-arm64.iso)
 - [Ubuntu 24.04 LTS amd64 release listing](https://releases.ubuntu.com/noble/)
 - [Ubuntu 24.04 LTS ARM64 release listing](https://cdimage.ubuntu.com/releases/noble/release/)
 
