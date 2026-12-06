@@ -7,7 +7,7 @@ Use an authorized, disposable Ubuntu Server **24.04 LTS** guest with a recovery 
 - [Ubuntu 24.04 LTS amd64 release listing](https://releases.ubuntu.com/noble/)
 - [Ubuntu 24.04 LTS ARM64 release listing](https://cdimage.ubuntu.com/releases/noble/release/)
 
-Rocky Linux 9 is a comparison route. It has no runtime validation for this edition. For that route, choose the correct Rocky Linux 9 Minimal installer: [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
+Rocky Linux 9 is a comparison route. Selected DNF/RPM and NGINX exercises were verified on Rocky Linux 9.9 ARM64. Follow Ubuntu Server for the full course. For that route, choose the correct Rocky Linux 9 Minimal installer: [x86_64](https://download.rockylinux.org/pub/rocky/9/isos/x86_64/Rocky-9-latest-x86_64-minimal.iso) or [aarch64](https://download.rockylinux.org/pub/rocky/9/isos/aarch64/Rocky-9-latest-aarch64-minimal.iso).
 
 ## Install Ubuntu Server in a new VM
 
