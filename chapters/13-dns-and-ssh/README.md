@@ -2,7 +2,7 @@
 
 **Book:** printed page 1643 · **Competency checklist:** printed page 2651.
 
-**Chapter Review Edition:** Knowledge Check and Final Practice on **1768A**. Cheat Sheet and answers on **1768B**.
+**In the book** · Review starts on printed page **1768A** and the Cheat Sheet starts on **1768B**. Use the links in the review section to open Final Practice or Answers.
 
 ## Verify an authorized remote transfer
 

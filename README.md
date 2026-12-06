@@ -36,7 +36,7 @@ Use the book for the walkthroughs and the repository for practice inputs, verifi
 | Chapter 19: Linux Security and Beginner Server Hardening | 2375 | [Practice and evidence](chapters/19-server-hardening/README.md) | 2664 | 2506A / 2506B |
 | Chapter 20: Complete Linux Administration and Troubleshooting Project | 2507 | [Practice and evidence](chapters/20-capstone/README.md) | 2666 | 2618A / 2618B |
 
-The Review pages column applies to the Chapter Review Edition. The A page holds Knowledge Check and Final Practice. The B page holds the Cheat Sheet and answers.
+The first page in the Review column opens the chapter review. Follow its links to Final Practice and Answers. The second page opens the Cheat Sheet.
 
 ## Use the book and repository together
 

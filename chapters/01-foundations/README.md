@@ -2,7 +2,7 @@
 
 **Book:** printed page 169 · **Competency checklist:** printed page 2627.
 
-**Chapter Review Edition:** Knowledge Check and Final Practice on **254A**. Cheat Sheet and answers on **254B**.
+**In the book** · Review starts on printed page **254A** and the Cheat Sheet starts on **254B**. Use the links in the review section to open Final Practice or Answers.
 
 ## Identify your session
 

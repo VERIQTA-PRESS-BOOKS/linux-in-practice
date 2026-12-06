@@ -2,7 +2,7 @@
 
 **Book:** printed page 2022 · **Competency checklist:** printed page 2657.
 
-**Chapter Review Edition:** Knowledge Check and Final Practice on **2132A**. Cheat Sheet and answers on **2132B**.
+**In the book** · Review starts on printed page **2132A** and the Cheat Sheet starts on **2132B**. Use the links in the review section to open Final Practice or Answers.
 
 ## Trace a time-bounded symptom
 
