@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="288" viewBox="0 0 640 288" role="img" aria-labelledby="title desc">
+  <title id="title">Choose your Linux lab setup</title>
+  <desc id="desc">For a local VM, choose VirtualBox on Windows, UTM on macOS, or Virtual Machine Manager on Linux. For a cloud VM, use the AWS guide. If you have a lab VM already, open its console or connect over SSH.</desc>
+  <rect x="1" y="1" width="638" height="286" rx="12" fill="#FFFFFF" stroke="#B7C8BE" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#173F32">
+    <text x="22" y="35" font-size="23" font-weight="700">Choose your Linux lab setup</text>
+    <rect x="21" y="53" width="598" height="104" rx="8" fill="#EAF2ED"/>
+    <text x="38" y="80" font-size="18" font-weight="700">Create a VM on your computer</text>
+    <g font-size="18" fill="#202420">
+      <text x="38" y="114">Windows</text><text x="235" y="114">macOS</text><text x="413" y="114">Linux desktop</text>
+      <text x="38" y="140">VirtualBox</text><text x="235" y="140">UTM</text><text x="413" y="140">Virtual Machine Manager</text>
+    </g>
+    <rect x="21" y="170" width="286" height="97" rx="8" fill="#E8EFF8"/>
+    <text x="38" y="204" font-size="18" font-weight="700">Create a cloud VM</text>
+    <text x="38" y="236" font-size="18" fill="#202420">Follow the AWS EC2 guide</text>
+    <rect x="320" y="170" width="299" height="97" rx="8" fill="#FFF4DF"/>
+    <text x="337" y="204" font-size="18" font-weight="700">Already have a lab VM?</text>
+    <text x="337" y="236" font-size="18" fill="#202420">Open its console or use SSH</text>
+  </g>
+</svg>

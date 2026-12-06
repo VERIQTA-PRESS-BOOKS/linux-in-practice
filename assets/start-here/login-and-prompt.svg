@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="337" viewBox="0 0 640 337" role="img" aria-labelledby="title desc">
+  <title id="title">Recognize the login and shell prompts</title>
+  <desc id="desc">At linux-lab login, enter your username, then your password when asked. When the shell prompt veriqta at linux-lab appears, type only the command after the dollar sign.</desc>
+  <rect x="1" y="1" width="638" height="335" rx="12" fill="#FFFFFF" stroke="#B7C8BE" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" fill="#173F32">
+    <text x="22" y="35" font-size="23" font-weight="700">From login to your first command</text>
+    <text x="22" y="69" font-size="19" font-weight="700">1. Sign in</text>
+    <rect x="22" y="81" width="596" height="76" rx="7" fill="#101A2B"/>
+    <g font-family="DejaVu Sans Mono, monospace" font-size="18" fill="#F8FAFC">
+      <text x="40" y="111">linux-lab login: <tspan fill="#86EFAC">veriqta</tspan></text>
+      <text x="40" y="138">Password:</text>
+    </g>
+    <text x="22" y="182" font-size="18" fill="#202420">Your password stays hidden as you type.</text>
+    <text x="22" y="221" font-size="19" font-weight="700">2. Run a command after the prompt appears</text>
+    <rect x="22" y="233" width="596" height="54" rx="7" fill="#101A2B"/>
+    <text x="40" y="266" fill="#86EFAC" font-family="DejaVu Sans Mono, monospace" font-size="18">veriqta@linux-lab:~$ <tspan fill="#F8FAFC">whoami</tspan></text>
+    <text x="22" y="314" font-size="18" fill="#202420">Type only whoami and press Enter.</text>
+  </g>
+</svg>

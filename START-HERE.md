@@ -2,9 +2,10 @@
 
 Set up one Ubuntu Server virtual machine (VM) before you open Chapter 1. Your **host** is the computer you already use. Your **guest** is the Ubuntu system you create inside it. The **VM console** is the window in your VM app that shows the guest’s screen.
 
-1. [Download Ubuntu Server](#download-ubuntu-server).
-2. Create your VM on [Windows](#windows-with-virtualbox), [macOS](#macos-with-utm), or [Linux](#linux-desktop-with-virtual-machine-manager). If you prefer a cloud VM, follow the [AWS EC2 setup guide](AWS-LAB.md). If someone already gave you a lab VM, [start there](#already-have-a-lab-server).
-3. If you created a local VM, [install Ubuntu](#install-ubuntu-server-in-a-new-vm). Once your local or cloud machine is ready, [sign in and check your terminal](#sign-in-and-check-your-terminal), then [copy your practice files](#copy-the-practice-files).
+![Choose a local VM, an AWS cloud VM, or an existing lab VM. Use the setup links below.](assets/start-here/choose-your-setup.svg)
+
+1. For a local VM, [download Ubuntu Server](#download-ubuntu-server) and choose your setup for [Windows](#windows-with-virtualbox), [macOS](#macos-with-utm), or [Linux](#linux-desktop-with-virtual-machine-manager). If you prefer a cloud VM, follow the [AWS EC2 setup guide](AWS-LAB.md). If someone already gave you a lab VM, [start there](#already-have-a-lab-server).
+2. If you created a local VM, [install Ubuntu](#install-ubuntu-server-in-a-new-vm). Once your local or cloud machine is ready, [sign in and check your terminal](#sign-in-and-check-your-terminal), then [copy your practice files](#copy-the-practice-files).
 
 ## Download Ubuntu Server
 
@@ -65,6 +66,8 @@ If an instructor or lab provider gave you an Ubuntu VM, open its console and sig
 
 ## Install Ubuntu Server in a new VM
 
+![On a local VM, type Linux commands in the Ubuntu guest console inside your VM app.](assets/start-here/find-the-ubuntu-console.svg)
+
 1. Open the VM console. Select the Ubuntu Server boot option when prompted. Click inside the console if the installer isn't receiving keyboard input.
 2. Pick your language and keyboard layout. Use the arrow keys and Enter to move through the menus.
 3. **Choose the installation settings.** Choose Ubuntu Server and accept the network defaults if the VM received an address. Use guided storage on the new virtual disk. Before confirming, check that the selected disk is the empty virtual disk you created.
@@ -76,6 +79,8 @@ If you need help recognizing an installer screen, open the [Ubuntu Server instal
 ## Sign in and check your terminal
 
 After boot, the VM console shows a text login prompt such as `linux-lab login:`. Type your username and press Enter. Type your password at the next prompt. The console hides the password while you type. Press Enter again.
+
+![Enter your username and password at login. Once the shell prompt appears, type the command after it.](assets/start-here/login-and-prompt.svg)
 
 A prompt such as `veriqta@linux-lab:~$` means you are signed in and Bash is ready for a command. Type the lines below one at a time. Press Enter after each line.
 
