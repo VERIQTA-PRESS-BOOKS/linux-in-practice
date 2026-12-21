@@ -2,13 +2,13 @@
 
 **Book:** printed page 255 · **Competency checklist:** printed page 2629.
 
-**In the book** · Review starts on printed page **342A** and the Cheat Sheet starts on **342B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **342A** · Final Practice **342A3** · Answers **342A4** · Cheat Sheet **342B**.
 
 ## Compare paths
 
 Use your workspace from Chapter 1. Reach its project directory once by its full path and once from the workspace using the relative name project. Run pwd at the end of each route.
 
-**Companion resource:** [project/](../../fixtures/project/).
+**Companion resource:** [project/](../../practice-files/project/).
 
 ## Evidence to save
 

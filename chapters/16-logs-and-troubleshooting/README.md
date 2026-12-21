@@ -2,13 +2,13 @@
 
 **Book:** printed page 2022 · **Competency checklist:** printed page 2657.
 
-**In the book** · Review starts on printed page **2132A** and the Cheat Sheet starts on **2132B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **2132A** · Final Practice **2132A3** · Answers **2132A4** · Cheat Sheet **2132B**.
 
 ## Trace a time-bounded symptom
 
 Start with logs/service.log to practice choosing relevant lines. Then use the authorized lab unit and the chapter’s journal filters for actual service evidence.
 
-**Companion resource:** [logs/service.log](../../fixtures/logs/service.log).
+**Companion resource:** [logs/service.log](../../practice-files/logs/service.log).
 
 ## Evidence to save
 

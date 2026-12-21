@@ -2,7 +2,7 @@
 
 **Book:** printed page 1516 · **Competency checklist:** printed page 2649.
 
-**In the book** · Review starts on printed page **1642A** and the Cheat Sheet starts on **1642B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **1642A** · Final Practice **1642A3** · Answers **1642A4** · Cheat Sheet **1642B**.
 
 ## Identify a listener
 

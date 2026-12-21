@@ -2,7 +2,7 @@
 
 **Book:** printed page 860 · **Competency checklist:** printed page 2639.
 
-**In the book** · Review starts on printed page **979A** and the Cheat Sheet starts on **979B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **979A** · Final Practice **979A3** · Answers **979A4** · Cheat Sheet **979B**.
 
 ## Separate a result from an error
 
@@ -15,7 +15,7 @@ grep '^[^ ]* ERROR ' logs/service.log | wc -l
 
 Repeat the diagnosis with a missing path in your scratch workspace.
 
-**Companion resource:** [logs/service.log](../../fixtures/logs/service.log).
+**Companion resource:** [logs/service.log](../../practice-files/logs/service.log).
 
 ## Evidence to save
 

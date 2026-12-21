@@ -2,7 +2,7 @@
 
 **Book:** printed page 1104 · **Competency checklist:** printed page 2643.
 
-**In the book** · Review starts on printed page **1244A** and the Cheat Sheet starts on **1244B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **1244A** · Final Practice **1244A3** · Answers **1244A4** · Cheat Sheet **1244B**.
 
 ## Compare unit state and service behavior
 

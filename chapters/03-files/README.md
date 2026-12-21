@@ -2,13 +2,13 @@
 
 **Book:** printed page 343 · **Competency checklist:** printed page 2631.
 
-**In the book** · Review starts on printed page **464A** and the Cheat Sheet starts on **464B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **464A** · Final Practice **464A3** · Answers **464A4** · Cheat Sheet **464B**.
 
 ## Compare a copy and a link
 
 In your private scratch workspace, use the book to copy project/config/app.conf and create a symbolic link to it. Rename the original inside that scratch workspace after recording the initial state.
 
-**Companion resource:** [project/config/app.conf](../../fixtures/project/config/app.conf).
+**Companion resource:** [project/config/app.conf](../../practice-files/project/config/app.conf).
 
 ## Evidence to save
 

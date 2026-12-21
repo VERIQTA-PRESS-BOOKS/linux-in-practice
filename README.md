@@ -2,18 +2,19 @@
 
 **Official companion repository for _Linux in Practice_ by Ann Ogechi Felix, published by VERIQTA PRESS.**
 
-Follow the walkthroughs in your copy of *Linux in Practice*. Download your practice files here and use the lab record to save your results. Use the printed page numbers in the table below to find each chapter in the first edition.
+Follow the walkthroughs in your copy of *Linux in Practice*. Download your practice files here and use the lab record to save your results. Use the printed page numbers below to find each chapter in your copy.
 
 - [Start here](START-HERE.md)
 - [Record your lab evidence](templates/lab-record.md)
 - [Assess your Chapter 20 capstone](assessments/capstone.md)
 - [Copy the fillable capstone scorecard](assessments/capstone-scorecard.md)
 - [See a sample submission](assessments/capstone-example.md)
-- [Choose your lab environment](VALIDATION.md)
+- [Choose your lab environment](LAB-ENVIRONMENTS.md)
+- [Find the practice files for your chapter](PRACTICE-FILES.md)
 
 ## Find your chapter
 
-| Chapter | Book page | Companion guide | Competency checklist | Review pages |
+| Chapter | Book page | Companion guide | Competency checklist | Knowledge Check / Cheat Sheet |
 |---|---:|---|---:|---|
 | Chapter 1: Linux Foundations and Getting Started | 169 | [Practice and evidence](chapters/01-foundations/README.md) | 2627 | 254A / 254B |
 | Chapter 2: Linux Filesystem and Navigation | 255 | [Practice and evidence](chapters/02-filesystem/README.md) | 2629 | 342A / 342B |
@@ -36,10 +37,10 @@ Follow the walkthroughs in your copy of *Linux in Practice*. Download your pract
 | Chapter 19: Linux Security and Beginner Server Hardening | 2375 | [Practice and evidence](chapters/19-server-hardening/README.md) | 2664 | 2506A / 2506B |
 | Chapter 20: Complete Linux Administration and Troubleshooting Project | 2507 | [Practice and evidence](chapters/20-capstone/README.md) | 2666 | 2618A / 2618B |
 
-The first page in the Review column opens the chapter review. Follow its links to Final Practice and Answers. The second page opens the Cheat Sheet.
+Each chapter guide lists the printed pages for the Knowledge Check, Final Practice, Answers, and Cheat Sheet. Use the page numbers in the book to move between those sections.
 
 ## Use the book and repository together
 
-Open your chapter, then use its companion guide to find your practice files and see what to record. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
+Open your chapter, then use its companion guide to find your practice files and see what to record. Use the book for the walkthrough and the repository for files you can copy into your own lab. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
 
 For a fresh lab, use the setup instructions on printed page 73 and the Lab Guide on page 2619. Use the core assessment on page 2677 and the [assessment workflow](assessments/capstone.md) for the single-server capstone.

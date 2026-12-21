@@ -2,7 +2,7 @@
 
 **Book:** printed page 1893 · **Competency checklist:** printed page 2655.
 
-**In the book** · Review starts on printed page **2021A** and the Cheat Sheet starts on **2021B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **2021A** · Final Practice **2021A3** · Answers **2021A4** · Cheat Sheet **2021B**.
 
 ## Read a baseline and interval
 

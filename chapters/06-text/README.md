@@ -2,7 +2,7 @@
 
 **Book:** printed page 738 · **Competency checklist:** printed page 2637.
 
-**In the book** · Review starts on printed page **859A** and the Cheat Sheet starts on **859B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **859A** · Final Practice **859A3** · Answers **859A4** · Cheat Sheet **859B**.
 
 ## Inspect matching lines
 
@@ -13,7 +13,7 @@ grep -n '^[^ ]* ERROR ' logs/service.log
 grep -c '^[^ ]* ERROR ' logs/service.log
 ```
 
-**Companion resource:** [logs/service.log](../../fixtures/logs/service.log).
+**Companion resource:** [logs/service.log](../../practice-files/logs/service.log).
 
 ## Evidence to save
 

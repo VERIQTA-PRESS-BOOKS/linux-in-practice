@@ -2,13 +2,13 @@
 
 **Book:** printed page 599 · **Competency checklist:** printed page 2635.
 
-**In the book** · Review starts on printed page **737A** and the Cheat Sheet starts on **737B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **737A** · Final Practice **737A3** · Answers **737A4** · Cheat Sheet **737B**.
 
 ## Prove a permission rule
 
 Use a private copy of project/config/app.conf and two test accounts in the disposable guest. Check the directory path as well as the file mode before using the chapter’s permission exercise.
 
-**Companion resource:** [project/config/app.conf](../../fixtures/project/config/app.conf).
+**Companion resource:** [project/config/app.conf](../../practice-files/project/config/app.conf).
 
 ## Evidence to save
 

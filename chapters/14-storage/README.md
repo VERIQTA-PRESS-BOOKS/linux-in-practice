@@ -2,7 +2,7 @@
 
 **Book:** printed page 1769 · **Competency checklist:** printed page 2653.
 
-**In the book** · Review starts on printed page **1892A** and the Cheat Sheet starts on **1892B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **1892A** · Final Practice **1892A3** · Answers **1892A4** · Cheat Sheet **1892B**.
 
 ## Connect device and mount evidence
 

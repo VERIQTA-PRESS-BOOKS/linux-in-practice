@@ -2,13 +2,13 @@
 
 **Book:** printed page 1643 · **Competency checklist:** printed page 2651.
 
-**In the book** · Review starts on printed page **1768A** and the Cheat Sheet starts on **1768B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **1768A** · Final Practice **1768A3** · Answers **1768A4** · Cheat Sheet **1768B**.
 
 ## Verify an authorized remote transfer
 
 Follow the book’s SSH procedure for two authorized lab endpoints. Establish the server’s expected host key separately. Transfer the sample file and compare the received copy.
 
-**Companion resource:** [transfer/sample.txt](../../fixtures/transfer/sample.txt).
+**Companion resource:** [transfer/sample.txt](../../practice-files/transfer/sample.txt).
 
 ## Evidence to save
 

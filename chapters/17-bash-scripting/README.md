@@ -2,7 +2,7 @@
 
 **Book:** printed page 2133 · **Competency checklist:** printed page 2660.
 
-**In the book** · Review starts on printed page **2251A** and the Cheat Sheet starts on **2251B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **2251A** · Final Practice **2251A3** · Answers **2251A4** · Cheat Sheet **2251B**.
 
 ## Exercise both exit paths
 

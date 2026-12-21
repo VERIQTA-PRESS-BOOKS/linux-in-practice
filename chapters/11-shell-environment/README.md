@@ -2,7 +2,7 @@
 
 **Book:** printed page 1373 · **Competency checklist:** printed page 2647.
 
-**In the book** · Review starts on printed page **1515A** and the Cheat Sheet starts on **1515B**. Use the links in the review section to open Final Practice or Answers.
+**Find it in the book** · Knowledge Check **1515A** · Final Practice **1515A3** · Answers **1515A4** · Cheat Sheet **1515B**.
 
 ## Observe inheritance
 

@@ -129,7 +129,13 @@ From the repository root, run:
 bash tools/start-lab.sh
 ```
 
-The script prints a new scratch directory. Copy the printed path into your lab notes and change into that directory before opening the practice files. Make changes in your workspace so you can return to the original files if needed.
+The script prints the full path of a fresh practice workspace. Copy that path into your lab notes. To create a workspace and enter it in one step, use this instead:
+
+```bash
+lab_dir=$(bash tools/start-lab.sh) && cd -- "$lab_dir" && pwd
+```
+
+Use the copy in your workspace when an exercise asks you to change a file. The [practice file index](PRACTICE-FILES.md) shows which chapters use each file.
 
 Use an ordinary account. The starter script does not install packages, change services, or ask for administrative privileges. For storage, service, and firewall exercises, use the isolation and recovery steps in the corresponding chapter. Keep a known working access path before changing remote access.
 
