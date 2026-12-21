@@ -2,31 +2,36 @@
 
 **Book:** printed page 860 · **Competency checklist:** printed page 2639.
 
-**Find it in the book** · Knowledge Check **979A** · Final Practice **979A3** · Answers **979A4** · Cheat Sheet **979B**.
+| What you need | Printed pages |
+| --- | --- |
+| Create the main practice directory | 870 |
+| Create the first API log | 900 |
+| Create the application log for the main lab | 928 |
+| Build and count a report with `tee` | 939T |
+| Take the Knowledge Check | 979A–979A2 |
+| Complete Final Practice | 979A3 |
+| Check your answers | 979A4–979A5 |
+| Create the Final Practice workspace and log | 979A6 |
+| Follow the verification commands | 979A7 |
+| Compare the two pipeline statuses | 979A7T |
+| Use the Chapter 7 Cheat Sheet | 979B–979B2 |
+| Verify the report and separated streams | 979T |
 
-## Separate a result from an error
+## Inspect matching lines before you count
 
-Run the chapter’s search and count practice on logs/service.log. Match the severity field after the timestamp. Inspect the matching lines before adding `wc -l`.
+Try this quick drill from the repository root using the [practice log](../../practice-files/logs/service.log).
 
 ```bash
-grep '^[^ ]* ERROR ' logs/service.log
-grep '^[^ ]* ERROR ' logs/service.log | wc -l
+grep '^[^ ]* ERROR ' practice-files/logs/service.log
+grep '^[^ ]* ERROR ' practice-files/logs/service.log | wc -l
 ```
 
-Repeat the diagnosis with a missing path in your scratch workspace.
+The filter finds two records with severity `ERROR`. Read both records before relying on the count.
 
-**Companion resource:** [logs/service.log](../../practice-files/logs/service.log).
+## Build and verify the full report
 
-## Evidence to save
+Follow page 979A6 to create `service log.txt` in your scratch workspace. Use the worked commands on page 979A7 to save matching records with `tee`, keep output separate from diagnostics, and capture the status before running another command. Compare your output with pages 939T, 979A7T, and 979T.
 
-- **Build a pipeline in stages:** Save a small sample of the intermediate result and the final result.
-
-- **Separate data and diagnostics:** Show evidence of a failed input separately from standard output.
-
-- **Explain the exit status:** Record the status immediately and interpret it for the command used.
-
-## Worked check
-
-Your notes explain the matched result separately from the diagnostic and status for the missing input.
+Both missing-input pipelines print zero. In the book’s Bash example, the default pipeline returns status 0, and the pipeline with `pipefail` returns status 2. Save the diagnostic and status with the count so your notes explain what happened.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)
