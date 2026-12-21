@@ -2,22 +2,27 @@
 
 **Book:** printed page 465 · **Competency checklist:** printed page 2633.
 
-**Find it in the book** · Knowledge Check **598A** · Final Practice **598A3** · Answers **598A4** · Cheat Sheet **598B**.
+| What you need | Printed pages |
+| --- | --- |
+| Prepare your disposable Ubuntu VM | 465A |
+| Find the commands for Final Practice | 465B |
+| Compare account records with an open shell | 465T |
+| Take the Knowledge Check | 598A–598A2 |
+| Complete Final Practice | 598A3 |
+| Check your answers | 598A4–598A5 |
+| Use the Chapter 4 Cheat Sheet | 598B–598B2 |
+| Compare a fresh login and verify cleanup | 598T |
 
-## Observe a fresh session
+## Keep track of your sessions
 
-In the disposable guest, follow the chapter exercise to verify effective identity and group membership. Compare configured membership with a new lab session after the exercise’s authorized group change.
+Start with the setup on page 465A. When you reach Final Practice, keep terminal 1 signed in as your authorized administrator. Use terminal 2 for Alice’s existing shell. From terminal 1, run the fresh-login check on page 465B after you change Alice’s group membership.
 
 ## Evidence to save
 
-- **Identify an account and group:** Record effective identity and the relevant active group list.
+- Compare Alice’s configured membership, the groups in her existing shell, and the groups a fresh login reports.
+- Check that Bob stayed outside the lab group. Record the service account’s shell and the identity reported by your authorized command.
+- After cleanup, check that the temporary account records, group records, and home paths are gone. Record the identity of your administrator session.
 
-- **Verify a membership change:** Compare configured membership with a fresh login in the lab.
-
-- **Explain delegated access:** Describe which named account is allowed to perform the authorized operation.
-
-## Worked check
-
-You can explain why an already-open session may keep its earlier active groups.
+An open shell can keep the groups it received when it started. Compare your results with pages 465T and 598T. Keep passwords and private account records out of your notes.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)
