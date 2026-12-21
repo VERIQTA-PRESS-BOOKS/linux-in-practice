@@ -2,13 +2,13 @@
 
 **Book:** printed page 343 · **Competency checklist:** printed page 2631.
 
-**Find it in the book** · Knowledge Check **464A** · Final Practice **464A3** · Answers **464A4** · Cheat Sheet **464B**.
+**Find it in the book** · Knowledge Check **464A** · Final Practice **464A3** · Worked terminals **464A3T** · Answers **464A4** · Cheat Sheet **464B**.
 
 ## Compare a copy and a link
 
-In your private scratch workspace, use the book to copy project/config/app.conf and create a symbolic link to it. Rename the original inside that scratch workspace after recording the initial state.
+Create your Chapter 3 workspace on printed page **343A**. Use `linux-part3` for the lesson examples, `file-practice` for the project lab on pages **419–432**, and `final/` for Final Practice. If you open a new Bash session, restore the workspace variable to the full path you recorded. In `final/`, follow the book’s steps to copy and link the supplied `source/app.conf`, then rename the original and compare the results.
 
-**Companion resource:** [project/config/app.conf](../../practice-files/project/config/app.conf).
+**Optional extra practice:** [project/config/app.conf](../../practice-files/project/config/app.conf). Copy it into a separate scratch workspace. Final Practice uses the files made on page **343A**.
 
 ## Evidence to save
 
