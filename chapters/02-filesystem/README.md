@@ -2,13 +2,13 @@
 
 **Book:** printed page 255 · **Competency checklist:** printed page 2629.
 
-**Find it in the book** · Knowledge Check **342A** · Final Practice **342A3** · Answers **342A4** · Cheat Sheet **342B**.
+**Find it in the book** · Knowledge Check **342A** · Final Practice **342A3** · Worked terminals **342A3T** · Answers **342A4** · Cheat Sheet **342B**.
 
 ## Compare paths
 
-Use your workspace from Chapter 1. Reach its project directory once by its full path and once from the workspace using the relative name project. Run pwd at the end of each route.
+Create your Chapter 2 workspace using printed page **255A**. Keep the same ordinary-user Bash session, or restore the workspace variable to the exact path you recorded. Reach its `project` directory by both routes and run `pwd` at the end of each. After exploring `/var/log`, return to your workspace before testing the missing directory.
 
-**Companion resource:** [project/](../../practice-files/project/).
+**Optional extra practice:** [project/](../../practice-files/project/). Use a separate scratch workspace for these files. For Final Practice, use the project and hidden `.lab-note` created on page **255A**.
 
 ## Evidence to save
 
