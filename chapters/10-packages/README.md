@@ -2,22 +2,33 @@
 
 **Book:** printed page 1245 · **Competency checklist:** printed page 2645.
 
-**Find it in the book** · Knowledge Check **1372A** · Final Practice **1372A3** · Answers **1372A4** · Cheat Sheet **1372B**.
+| What you need | Printed pages |
+| --- | --- |
+| Check the Ubuntu VM and package tools | 1328A |
+| Refresh metadata, install, and preview removal | 1329–1333 |
+| Use the optional Rocky Linux 9 comparison | 1334–1337 |
+| Take the Knowledge Check | 1372A–1372A2 |
+| Complete Final Practice | 1372A3 |
+| Check your answers | 1372A4–1372A5 |
+| Plan the Ubuntu package change | 1372A6 |
+| Verify the installation | 1372A7 |
+| Compare metadata, candidates, and the installation plan | 1372A7T |
+| Use the Chapter 10 Cheat Sheet | 1372B–1372B2 |
+| Compare the executable, ownership, and removal preview | 1372T |
 
-## Compare installed and available packages
+## Compare installed and available versions
 
-Record the actual distribution and use the approved package branch. On Ubuntu, use the chapter’s installed-package and repository-candidate queries for Bash.
+On Ubuntu, `apt-cache policy bash` shows the installed and candidate versions. Record the candidate’s repository. This query leaves installed packages alone.
 
-## Evidence to save
+## Plan and verify the lab installation
 
-- **Identify the package family:** Record the distribution release and select its package manager.
+Start with a clean disposable Ubuntu VM and check that `tree` is absent. Follow page 1372A6 to refresh metadata and simulate the installation. Review the install, upgrade, and removal counts, then compare them with the real transaction before confirming.
 
-- **Compare installed and available:** Explain a local package record and a repository candidate separately.
+Save these results with your lab notes:
 
-- **Verify an authorized change:** Record the package, executable, and behavior after a lab installation.
-
-## Worked check
-
-You can tell what is installed from what the repository offers. No package change is needed for this check.
+- The distribution, architecture, installed Bash version, and repository candidate.
+- The installation preview and the confirmed package version.
+- The path to `tree`, the package that owns it, and the output showing your practice file.
+- The removal preview after installation. Check that it proposes removing only `tree` before restoring the clean VM snapshot.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)
