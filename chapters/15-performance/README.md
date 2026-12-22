@@ -1,23 +1,27 @@
 # Chapter 15: Linux CPU, Memory, Swap, and Performance Fundamentals
 
-**Book:** printed page 1893 · **Competency checklist:** printed page 2655.
+Start Chapter 15 on printed page **1893**. The main resource investigation begins on **1981**. Use a disposable Ubuntu VM and keep one Bash terminal open for Final Practice.
 
-**Find it in the book** · Knowledge Check **2021A** · Final Practice **2021A3** · Answers **2021A4** · Cheat Sheet **2021B**.
+## Find your place in the book
 
-## Read a baseline and interval
-
-Use the chapter’s load, memory, and interval observations in the lab VM. Record the time of each check and select one reason why a brief snapshot might differ from a sustained reading.
+| What you want to do | Printed page |
+| --- | --- |
+| Take the Knowledge Check | 2021A–2021A2 |
+| Read the Final Practice task | 2021A3 |
+| Check your answers | 2021A4–2021A5 |
+| Save a baseline and identify the timed CPU worker | 2021A6–2021A6T |
+| Stop the worker and compare all three phases | 2021A7–2021A7T |
+| Identify the backing disk and sample its activity, if sysstat is available | 2021A7I |
+| Look up commands in the Cheat Sheet | 2021B–2021B2 |
+| Check the worker PID and exit status against the worked terminal | 2021T |
+| Check your skills against the competency checklist | 2655 |
 
 ## Evidence to save
 
-- **Establish a performance baseline:** Record CPU capacity, memory, load, and observation time.
+- Save the baseline, active, and recovery files with timestamps and the logical CPU count. For each phase, compare the later one-second rows from `vmstat` using the same fields.
+- Record the worker PID and its parent PID while the load is active. After waiting for the job, record its exit status and check that the exact worker PID has disappeared. In this lab, `143` is the early TERM result and `124` is the time-limit result.
+- Explain what changed across the three phases. Compare user CPU, system CPU, idle time, available memory, and swap traffic. Note what additional evidence would lead you to investigate a different resource.
 
-- **Observe activity over time:** Collect a small interval and distinguish active pressure from a snapshot.
-
-- **Explain an investigation:** Connect the symptom to evidence before proposing a change.
-
-## Worked check
-
-Your explanation separates the observed resource activity from a conclusion you have not verified.
+One busy worker can leave most of a multi-CPU VM idle. Use the worker’s process row alongside the VM-wide interval readings. If you suspect sustained pressure, collect a longer series of comparable samples.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)
