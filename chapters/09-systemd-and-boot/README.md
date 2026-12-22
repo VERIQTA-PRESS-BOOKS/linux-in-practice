@@ -2,22 +2,28 @@
 
 **Book:** printed page 1104 · **Competency checklist:** printed page 2643.
 
-**Find it in the book** · Knowledge Check **1244A** · Final Practice **1244A3** · Answers **1244A4** · Cheat Sheet **1244B**.
+| What you need | Printed pages |
+| --- | --- |
+| Check the disposable Ubuntu VM | 1184A |
+| Build and start the loopback web service | 1185–1192 |
+| Take the Knowledge Check | 1244A–1244A2 |
+| Complete Final Practice | 1244A3 |
+| Check your answers | 1244A4–1244A5 |
+| Record the baseline and add the temporary fault | 1244A6 |
+| Diagnose and recover the service | 1244A7 |
+| Compare current activity, enablement, and the socket | 1244A7T |
+| Use the Chapter 9 Cheat Sheet | 1244B–1244B2 |
+| Compare failed and recovered HTTP requests | 1244T |
 
-## Compare unit state and service behavior
+## Trace a service from systemd to the client
 
-Use the chapter’s systemd exercise in a full Ubuntu VM. Record whether your lab unit is active and enabled, then check a separate result from its process or client.
+Use the full disposable Ubuntu VM from page 1184A. Keep the original unit file after Steps 1–10 and run Final Practice in the same VM. Check the unit, its process, and the local HTTP response before adding the temporary drop-in.
 
 ## Evidence to save
 
-- **Explain the boot and service handoff:** Distinguish the firmware or boot path, kernel, and system manager.
-
-- **Inspect unit state:** Record whether a lab unit is active and whether it is enabled.
-
-- **Verify the service independently:** Use relevant journal evidence and a client or process check.
-
-## Worked check
-
-Your evidence distinguishes a configured boot setting from a currently active unit and a working service.
+- Record PID 1, the boot, the unit fragment and drop-ins, and the service process’s PID and owner.
+- Record the loopback socket and the original HTTP response. Compare the failed and recovered results using the same request.
+- Save the current-boot journal line that explains the working-directory failure.
+- Compare enablement before and after the fault. A manually started service can be active while disabled. Save your evidence before restoring the clean snapshot.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)
