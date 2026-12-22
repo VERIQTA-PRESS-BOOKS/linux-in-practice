@@ -16,7 +16,7 @@ Follow the walkthroughs in your copy of *Linux in Practice*. Download your pract
 
 | Chapter | Book page | Companion guide | Competency checklist | Knowledge Check / Cheat Sheet |
 |---|---:|---|---:|---|
-| Chapter 1: Linux Foundations and Getting Started | 1 | [Practice and evidence](chapters/01-foundations/README.md) | 2747 | 87 / 91 |
+| Chapter 1: Linux Foundations and Getting Started | 1 | [Practice and evidence](chapters/01-foundations/README.md) | 2747 | 87 / 80–85 |
 | Chapter 2: Linux Filesystem and Navigation | 93 | [Practice and evidence](chapters/02-filesystem/README.md) | 2749 | 184 / 190 |
 | Chapter 3: Creating, Copying, Moving, Finding, and Deleting Files | 193 | [Practice and evidence](chapters/03-files/README.md) | 2751 | 327 / 333 |
 | Chapter 4: Linux Users, Groups, Root, and sudo | 336 | [Practice and evidence](chapters/04-users-and-groups/README.md) | 2753 | 474 / 479 |
@@ -37,10 +37,10 @@ Follow the walkthroughs in your copy of *Linux in Practice*. Download your pract
 | Chapter 19: Linux Security and Beginner Server Hardening | 2434 | [Practice and evidence](chapters/19-server-hardening/README.md) | 2784 | 2567 / 2576 |
 | Chapter 20: Complete Linux Administration and Troubleshooting Project | 2579 | [Practice and evidence](chapters/20-capstone/README.md) | 2786 | 2694 / 2705 |
 
-Each chapter guide lists the printed pages for the Knowledge Check, Final Practice, Answers, and Cheat Sheet. Use the page numbers in the book to move between those sections.
+Each chapter guide lists the printed pages for the Knowledge Check, Final Practice, Answers, and Cheat Sheet. Use the page numbers in the book to move between those sections. For all twenty full references, open Cheat Sheets by Chapter on printed page 2870.
 
 ## Use the book and repository together
 
 Open your chapter, then use its companion guide to find your practice files and see what to record. Use the book for the walkthrough and the repository for files you can copy into your own lab. Keep your own hostnames, logs, credentials, keys, archives, and lab results outside this repository.
 
-For a fresh lab, use the setup instructions on printed page xxiii and the Lab Guide on page 2708. Use the core assessment on page 2797 and the [assessment workflow](assessments/capstone.md) for the single-server capstone.
+For a fresh lab, begin with Start Here on printed page viii and use the installer links on page xxiii and the Lab Guide on page 2708. Use the core assessment on page 2797 and the [assessment workflow](assessments/capstone.md) for the single-server capstone.
