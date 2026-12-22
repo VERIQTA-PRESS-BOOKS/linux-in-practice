@@ -2,7 +2,7 @@
 
 **Book:** printed page 1 · **Competency checklist:** printed page 2747.
 
-**Find it in the book** · Knowledge Check **87** · Final Practice **88** · Answers **90** · Quick Cheat Sheet **91**. Continue Final Practice on **89**. The full command reference is on **80–85** and the extra questions start on **75**.
+**Find it in the book** · Knowledge Check **87** · Final Practice **88** · Answers **90** · Full Cheat Sheet **80–85**. Continue Final Practice on **89**. The Quick Cheat Sheet is on **91**, and the extra questions start on **75**.
 
 ## Identify your session
 

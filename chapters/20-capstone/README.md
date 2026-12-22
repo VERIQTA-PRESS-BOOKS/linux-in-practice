@@ -31,7 +31,7 @@ For the restore, match the scheduler event with a `Verified archive:` line in th
 
 ## Verify the Ubuntu web service
 
-Use these checkpoints with printed pages **2599** and **2534–2537** on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
+Use these checkpoints with printed pages **2599** and **2606–2609** on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
 
 ```bash
 sudo chmod 751 /opt/veriqta-app
