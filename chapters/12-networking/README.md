@@ -2,22 +2,25 @@
 
 **Book:** printed page 1516 · **Competency checklist:** printed page 2649.
 
-**Find it in the book** · Knowledge Check **1642A** · Final Practice **1642A3** · Answers **1642A4** · Cheat Sheet **1642B**.
+| What you need | Printed pages |
+| --- | --- |
+| Check required tools and free local ports | 1598A |
+| Create the lab page and start the server | 1604–1605 |
+| Try the second loopback address | 1610–1611 |
+| Try a one-request name override and a download | 1612–1613 |
+| Take the Knowledge Check and check answers | 1642A–1642A2, 1642A4–1642A5 |
+| Complete Final Practice | 1642A3 |
+| Check the route, resolver, and socket | 1642A6 |
+| Compare the expected failures and stop the server | 1642A7 |
+| Use the Chapter 12 Cheat Sheet | 1642B–1642B2 |
+| Compare your terminal results | 1642A7T and 1642T |
 
-## Identify a listener
+## Trace a request in one VM
 
-Use your own VM for the chapter’s local address, routing, and TCP listener checks. Record the local destination address and port of a service you are authorized to inspect.
+Open two terminals inside the same disposable Ubuntu VM. Keep the Python server in Terminal 1 and run route, socket, and HTTP checks in Terminal 2. Use the loopback address from the book.
 
-## Evidence to save
+Record the selected route, the resolver result, the listening address and port, and the page returned by the successful request. Check that port 8081 has no listener before testing its expected refusal. Compare that TCP failure with the HTTP 404 from the server on port 8080.
 
-- **Read local addresses and routes:** Tie an address to an interface and describe the intended route.
-
-- **Interpret a listener:** Identify the local address and port and explain loopback scope.
-
-- **Test the intended path:** Record the authorized client, target, and exact application response.
-
-## Worked check
-
-You can explain why a loopback listener responds locally while a separate client cannot use that address.
+Use the book’s hostname override for one curl invocation. After stopping the server, check that its socket is gone and the original URL fails to connect.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)
