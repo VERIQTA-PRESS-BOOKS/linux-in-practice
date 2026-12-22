@@ -10,9 +10,28 @@ Use the book’s one-server project and an authorized client. Keep a private lab
 
 [Capstone instructions and rubric](../../assessments/capstone.md) · [Fillable scorecard](../../assessments/capstone-scorecard.md) · [Sample submission](../../assessments/capstone-example.md)
 
+## Follow the capstone
+
+| What you want to do | Printed pages |
+| --- | --- |
+| Start the lab and record your baseline | 2507–2522 |
+| Set up the accounts and practice paths | 2523–2528 |
+| Deploy and validate the Nginx site | 2534–2537, 2618A7 |
+| Verify the authorized client, SSH identity, and transfer | 2539–2543 |
+| Prepare the practice configuration before any backup | 2552A |
+| Install and schedule the verified-archive script | 2554–2557 |
+| Record the same client request before, during, and after the outage | 2618A8, 2618T |
+| Restore the scheduled archive and compare both trees | 2618A9–2618A9T |
+| Confirm persistence, a current-boot backup, and crontab cleanup | 2592–2593 |
+| Score your evidence against the five mandatory gates | 2677–2679 |
+
+Keep the client URL and successful heading check in your private record before stopping the service. Repeat that same request during the outage and after recovery. Save the time and result each time.
+
+For the restore, match the scheduler event with a `Verified archive:` line in the backup log. Use that archive to verify `recovery-check.conf` and compare both restored trees. After reboot, compare boot IDs and confirm that the temporary schedule produced a fresh archive before removing the lab entry.
+
 ## Verify the Ubuntu web service
 
-Use these checkpoints with sections 20.21 and 20.33–20.37 on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
+Use these checkpoints with printed pages **2527** and **2534–2537** on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
 
 ```bash
 sudo chmod 751 /opt/veriqta-app
