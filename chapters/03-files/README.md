@@ -1,14 +1,14 @@
 # Chapter 3: Creating, Copying, Moving, Finding, and Deleting Files
 
-**Book:** printed page 343 · **Competency checklist:** printed page 2631.
+**Book:** printed page 193 · **Competency checklist:** printed page 2751.
 
-**Find it in the book** · Knowledge Check **464A** · Final Practice **464A3** · Worked terminals **464A3T** · Answers **464A4** · Cheat Sheet **464B**.
+**Find it in the book** · Knowledge Check **327** · Final Practice **329** · Worked terminals **330** · Answers **331** · Cheat Sheet **333**.
 
 ## Compare a copy and a link
 
-Create your Chapter 3 workspace on printed page **343A**. Use `linux-part3` for the lesson examples, `file-practice` for the project lab on pages **419–432**, and `final/` for Final Practice. If you open a new Bash session, restore the workspace variable to the full path you recorded. In `final/`, follow the book’s steps to copy and link the supplied `source/app.conf`, then rename the original and compare the results.
+Create your Chapter 3 workspace on printed page **194**. Use `linux-part3` for the lesson examples, `file-practice` for the project lab on pages **273–294**, and `final/` for Final Practice. If you open a new Bash session, restore the workspace variable to the full path you recorded. In `final/`, follow the book’s steps to copy and link the supplied `source/app.conf`, then rename the original and compare the results.
 
-**Optional extra practice:** [project/config/app.conf](../../practice-files/project/config/app.conf). Copy it into a separate scratch workspace. Final Practice uses the files made on page **343A**.
+**Optional extra practice:** [project/config/app.conf](../../practice-files/project/config/app.conf). Copy it into a separate scratch workspace. Final Practice uses the files made on page **194**.
 
 ## Evidence to save
 

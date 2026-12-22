@@ -1,25 +1,32 @@
 # Chapter 17: Bash Shell Scripting From Zero
 
-**Book:** printed page 2133 · **Competency checklist:** printed page 2660.
+Start Chapter 17 on printed page **2165**. Build the system health-check project starting on **2238** and find the complete script on **2253–2256**. Then use the companion script to practice testing an HTTP check on a disposable server inside your Ubuntu VM.
 
-**Find it in the book** · Knowledge Check **2251A** · Final Practice **2251A3** · Answers **2251A4** · Cheat Sheet **2251B**.
+## Find your place
 
-## Exercise both exit paths
+| What you want to do | Printed page |
+| --- | --- |
+| Validate and test the system health-check script | 2256–2259 |
+| Take the Knowledge Check | 2285–2286 |
+| Read the Final Practice task and check your answers | 2287–2289 |
+| Save the HTTP script and start the loopback server | 2290 |
+| Verify the listener and page text | 2291 |
+| Test exit statuses and clean up the server | 2292 |
+| Compare the different-directory and stopped-server results | 2293 |
+| Look up Bash commands | 2294–2295 |
+| Compare the healthy, HTTP 404, and rejected-argument results | 2296 |
+| Check your skills against the competency checklist | 2780 |
 
-Use the companion health-check script on your local lab service. Read the script first and syntax-check it. Compare the response when the expected endpoint is healthy and when the disposable service is stopped.
+## Companion script
 
-**Companion resource:** [tools/check-lab-http.sh](../../tools/check-lab-http.sh).
+[Open check-lab-http.sh](../../tools/check-lab-http.sh). Open **Raw**, save the plain text in your home directory as `check-lab-http.sh`, and run the syntax check in the book before starting the lab server.
 
 ## Evidence to save
 
-- **Plan inputs and outcomes:** State the script inputs and the output or status expected.
+Record the command, expected status, observed status, and message for each case. Note whether the message appeared on standard output or standard error.
 
-- **Check and test the script:** Record a syntax check and a real run from the intended directory.
-
-- **Exercise both branches:** Demonstrate one successful input and one controlled failure.
-
-## Worked check
-
-Record each expected result, observed message, and exit status. The script accepts only loopback HTTP endpoints.
+- A successful check returns `0`. Verify it again from a different directory.
+- The HTTP 404 and stopped-server checks return `1`. Use the diagnostic to tell an HTTP response from a connection failure.
+- The argument `"two words"` returns `2` because the script rejects its format before running curl.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)

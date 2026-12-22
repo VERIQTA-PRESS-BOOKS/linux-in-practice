@@ -1,12 +1,12 @@
 # Chapter 1: Linux Foundations and Getting Started
 
-**Book:** printed page 169 · **Competency checklist:** printed page 2627.
+**Book:** printed page 1 · **Competency checklist:** printed page 2747.
 
-**Find it in the book** · Knowledge Check **254A** · Final Practice **254A2** · Answers **254A3** · Quick Cheat Sheet **254B**. Continue Final Practice on **254A2T**. The full command reference is on **248–253** and the extra questions start on **243**.
+**Find it in the book** · Knowledge Check **87** · Final Practice **88** · Answers **90** · Quick Cheat Sheet **91**. Continue Final Practice on **89**. The full command reference is on **80–85** and the extra questions start on **75**.
 
 ## Identify your session
 
-Use [Start Here](../../START-HERE.md) to set up your Ubuntu guest. Run the book’s opening checks one line at a time. Record the effective account, host, and working directory. Then check the running kernel, machine architecture, and distribution using the commands on printed pages **174–176**.
+Use [Start Here](../../START-HERE.md) to set up your Ubuntu guest. Run the book’s opening checks one line at a time. Record the effective account, host, and working directory. Then check the running kernel, machine architecture, and distribution using the commands on printed pages **6–8**.
 
 ## Evidence to save
 

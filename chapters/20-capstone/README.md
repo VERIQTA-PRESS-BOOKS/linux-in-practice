@@ -1,8 +1,8 @@
 # Chapter 20: Complete Linux Administration and Troubleshooting Project
 
-**Book:** printed page 2507 · **Competency checklist:** printed page 2666.
+**Book:** printed page 2579 · **Competency checklist:** printed page 2786.
 
-**Find it in the book** · Knowledge Check **2618A** · Final Practice **2618A3** · Answers **2618A5** · Cheat Sheet **2618B**.
+**Find it in the book** · Knowledge Check **2694** · Final Practice **2696** · Answers **2698** · Cheat Sheet **2705**.
 
 ## Make the capstone reproducible
 
@@ -10,9 +10,28 @@ Use the book’s one-server project and an authorized client. Keep a private lab
 
 [Capstone instructions and rubric](../../assessments/capstone.md) · [Fillable scorecard](../../assessments/capstone-scorecard.md) · [Sample submission](../../assessments/capstone-example.md)
 
+## Follow the capstone
+
+| What you want to do | Printed pages |
+| --- | --- |
+| Start the lab and record your baseline | 2579–2594 |
+| Set up the accounts and practice paths | 2595–2600 |
+| Deploy and validate the Nginx site | 2606–2609, 2700 |
+| Verify the authorized client, SSH identity, and transfer | 2611–2615 |
+| Prepare the practice configuration before any backup | 2625 |
+| Install and schedule the verified-archive script | 2627–2631 |
+| Record the same client request before, during, and after the outage | 2702, 2707 |
+| Restore the scheduled archive and compare both trees | 2703–2704 |
+| Confirm persistence, a current-boot backup, and crontab cleanup | 2667–2668 |
+| Score your evidence against the five mandatory gates | 2797–2799 |
+
+Keep the client URL and successful heading check in your private record before stopping the service. Repeat that same request during the outage and after recovery. Save the time and result each time.
+
+For the restore, match the scheduler event with a `Verified archive:` line in the backup log. Use that archive to verify `recovery-check.conf` and compare both restored trees. After reboot, compare boot IDs and confirm that the temporary schedule produced a fresh archive before removing the lab entry.
+
 ## Verify the Ubuntu web service
 
-Use these checkpoints with sections 20.21 and 20.33–20.37 on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
+Use these checkpoints with printed pages **2599** and **2534–2537** on the disposable Ubuntu VM. The application directory contains the public page. Directory mode `751` lets Nginx traverse it and leaves directory listing restricted. Keep the configuration, logs, and backup directories at `750`. After creating the page, set its mode to `644`.
 
 ```bash
 sudo chmod 751 /opt/veriqta-app
@@ -30,7 +49,7 @@ sudo nginx -t && sudo systemctl reload nginx
 curl -fsS http://127.0.0.1/ | grep -F 'Linux Server Is Working'
 ```
 
-If the immediate request sees the old page, repeat it after the reload settles. A blank check or HTTP error means the web gate is still open. Inspect the enabled symlinks and `/var/log/nginx/error.log`. Repeat the content check from the intended client using the server's private lab address.
+If the immediate request sees the old page, repeat it after the reload settles. If you see no matching heading or receive an HTTP error, keep investigating. Inspect the enabled symlinks and `/var/log/nginx/error.log`. Repeat the content check from the intended client using the server's private lab address.
 
 ## Verify the remaining gates
 

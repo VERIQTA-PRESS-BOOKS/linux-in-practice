@@ -1,14 +1,14 @@
 # Chapter 2: Linux Filesystem and Navigation
 
-**Book:** printed page 255 · **Competency checklist:** printed page 2629.
+**Book:** printed page 93 · **Competency checklist:** printed page 2749.
 
-**Find it in the book** · Knowledge Check **342A** · Final Practice **342A3** · Worked terminals **342A3T** · Answers **342A4** · Cheat Sheet **342B**.
+**Find it in the book** · Knowledge Check **184** · Final Practice **186** · Worked terminals **187** · Answers **188** · Cheat Sheet **190**.
 
 ## Compare paths
 
-Create your Chapter 2 workspace using printed page **255A**. Keep the same ordinary-user Bash session, or restore the workspace variable to the exact path you recorded. Reach its `project` directory by both routes and run `pwd` at the end of each. After exploring `/var/log`, return to your workspace before testing the missing directory.
+Create your Chapter 2 workspace using printed page **94**. Keep the same ordinary-user Bash session, or restore the workspace variable to the exact path you recorded. Reach its `project` directory by both routes and run `pwd` at the end of each. After exploring `/var/log`, return to your workspace before testing the missing directory.
 
-**Optional extra practice:** [project/](../../practice-files/project/). Use a separate scratch workspace for these files. For Final Practice, use the project and hidden `.lab-note` created on page **255A**.
+**Optional extra practice:** [project/](../../practice-files/project/). Use a separate scratch workspace for these files. For Final Practice, use the project and hidden `.lab-note` created on page **94**.
 
 ## Evidence to save
 

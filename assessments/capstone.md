@@ -1,11 +1,11 @@
 # Chapter 20 core capstone
 
-Open Chapter 20 on printed page **2507**, the final practical examination on **2600**, and the assessment on **2677–2679**. Scope: one disposable Linux server and an authorized client. Pass with **85/100** and every mandatory gate satisfied. Score evidence from your own lab.
+Open Chapter 20 on printed page **2579**, the final practical examination on **2675**, and the assessment on **2797–2799**. Use one disposable Linux server and an authorized client. Pass with **85/100** and every mandatory gate satisfied. Score evidence from your own lab.
 
 ## Complete and assess your capstone
 
-1. Open the final practical examination on page **2600**. Use printed pages **2618A** for the Knowledge Check, **2618A3** for Final Practice, **2618A5** for Answers, and **2618B** for the Cheat Sheet.
-2. Copy the [fillable scorecard](capstone-scorecard.md) and [lab record](../templates/lab-record.md) to a private workspace. Make one evidence entry per check and label it with a short ID such as E01. Record the date, lab role, expected result, actual result, and any recovery or verification step.
+1. Open the final practical examination on page **2675**. Use printed pages **2694** for the Knowledge Check, **2696** for Final Practice, **2698** for Answers, and **2705** for the Cheat Sheet.
+2. Copy the [scorecard](capstone-scorecard.md) and [lab record](../templates/lab-record.md) to a private workspace. Make one evidence entry per check and label it with a short ID such as E01. Record the date, lab role, expected result, actual result, and any recovery or verification step.
 3. Score each rubric row against that evidence. Award full points when all listed evidence is complete, zero when there is no demonstrated result, and partial points when some evidence is missing. For partial credit, record what you verified and what remains. Keep each score within its listed maximum.
 4. Add the eleven scores and check all five mandatory gates separately. Each gate needs evidence. A missed or unverified gate means the capstone is incomplete, even at 85 or above. Repeat the specific failed check after a correction.
 5. Use the [sample submission](capstone-example.md) as a model. For an instructor or study group, share only sanitized evidence through your agreed private channel. Keep keys, credentials, private host details, logs, and archives out of the public repository.

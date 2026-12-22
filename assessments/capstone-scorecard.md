@@ -1,6 +1,6 @@
 # Fillable Chapter 20 capstone scorecard
 
-Copy this file to your private workspace. Use the [rubric and assessment workflow](capstone.md) and the book's final practical examination on printed page **2600**. The core assessment appears on pages **2677–2679**.
+Copy this file to your private workspace. Use the [rubric and assessment workflow](capstone.md) and the book's final practical examination on printed page **2675**. The core assessment appears on pages **2797–2799**.
 
 - Learner:
 - Date and time zone:
@@ -26,7 +26,7 @@ Use local evidence IDs such as E01. Record missing evidence or the next step alo
 | Backup and recovery | 8 | | |
 | Troubleshooting and incident response | 8 | | |
 | Documentation and handoff | 4 | | |
-| **Total** | **100** | | |
+| **Total** | **xxxix** | | |
 
 ## Verify the mandatory gates
 

@@ -1,22 +1,22 @@
 # Chapter 5: Linux Permissions, Ownership, and Access Control
 
-**Book:** printed page 599 · **Competency checklist:** printed page 2635.
+**Book:** printed page 482 · **Competency checklist:** printed page 2755.
 
 | What you need | Printed pages |
 | --- | --- |
-| Prepare the VM and temporary accounts | 599A |
-| Add Alice to the practice group | 683 |
-| Find the Final Practice commands | 599B |
-| Compare the initial reads and the blocked path | 599T |
-| Take the Knowledge Check | 737A–737A2 |
-| Complete Final Practice | 737A3 |
-| Check your answers | 737A4–737A5 |
-| Use the Chapter 5 Cheat Sheet | 737B–737B2 |
-| Compare restored access and the new file’s mode | 737T |
+| Prepare the VM and temporary accounts | 483 |
+| Add Alice to the practice group | 570 |
+| Find the Final Practice commands | 484 |
+| Compare the initial reads and the blocked path | 485 |
+| Take the Knowledge Check | 625–626 |
+| Complete Final Practice | 627 |
+| Check your answers | 628–629 |
+| Use the Chapter 5 Cheat Sheet | 630–631 |
+| Compare restored access and the new file’s mode | 632 |
 
 ## Prove a permission rule
 
-Work in the disposable Ubuntu VM. Complete the setup on page 599A and Lab Step 15 on page 683. Follow page 599B to create `config.txt` and test access as Alice and Bob. The expected denials are part of the exercise. Compare your results with pages 599T and 737T.
+Work in the disposable Ubuntu VM. Complete the setup on page 483 and Lab Step 15 on page 570. Follow page 484 to create `config.txt` and test access as Alice and Bob. The expected denials are part of the exercise. Compare your results with pages 485 and 632.
 
 ## Evidence to save
 

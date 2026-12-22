@@ -12,7 +12,7 @@ Use this completed [scorecard](capstone-scorecard.md) as a practice example. Whe
 | E02 | Identity and permissions at 10:05 | An ordinary administrator reached the service through the expected access path. The application account could list its own directory. Its attempted write to the private configuration directory was denied. |
 | E03 | Storage at 10:10 | Recorded the mount source and free space for the application and backup paths. Inspected ownership and directory access separately. |
 | E04 | Client SSH and transfer at 10:15 | Compared the presented host fingerprint with the console fingerprint. Confirmed the remote account and matched the source and received file digests. |
-| E05 | Web service at 10:20 | Nginx configuration passed validation, the service was active, and the authorized client's request returned the heading “Linux Server Is Working.” |
+| E05 | Web service at 10:20 | The Nginx configuration check passed, the service was active, and the authorized client's request returned the heading “Linux Server Is Working.” |
 | E06 | Defensive change at 10:25 | Verified key-based login and the expected HTTP response from the client after the lab firewall change. Recorded console access and how to reverse the lab rule. |
 | E07 | Automation at 10:35 | Recorded health-check results with the service running and stopped. The current-boot cron journal and backup log showed the scheduled run and the resulting archive. |
 | E08 | Monitoring at 10:55 | Retained the service journal for the fault window and checked service state. The performance portion lacked a measured resource baseline. |

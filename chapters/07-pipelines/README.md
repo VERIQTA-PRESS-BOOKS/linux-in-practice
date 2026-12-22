@@ -1,21 +1,21 @@
 # Chapter 7: Linux Pipes, Redirection, and Command Chaining
 
-**Book:** printed page 860 · **Competency checklist:** printed page 2639.
+**Book:** printed page 768 · **Competency checklist:** printed page 2759.
 
 | What you need | Printed pages |
 | --- | --- |
-| Create the main practice directory | 870 |
-| Create the first API log | 900 |
-| Create the application log for the main lab | 928 |
-| Build and count a report with `tee` | 939T |
-| Take the Knowledge Check | 979A–979A2 |
-| Complete Final Practice | 979A3 |
-| Check your answers | 979A4–979A5 |
-| Create the Final Practice workspace and log | 979A6 |
-| Follow the verification commands | 979A7 |
-| Compare the two pipeline statuses | 979A7T |
-| Use the Chapter 7 Cheat Sheet | 979B–979B2 |
-| Verify the report and separated streams | 979T |
+| Create the main practice directory | 778 |
+| Create the first API log | 808 |
+| Create the application log for the main lab | 836 |
+| Build and count a report with `tee` | 848 |
+| Take the Knowledge Check | 889–890 |
+| Complete Final Practice | 891 |
+| Check your answers | 892–893 |
+| Create the Final Practice workspace and log | 894 |
+| Follow the verification commands | 895 |
+| Compare the two pipeline statuses | 896 |
+| Use the Chapter 7 Cheat Sheet | 897–898 |
+| Verify the report and separated streams | 899 |
 
 ## Inspect matching lines before you count
 
@@ -30,7 +30,7 @@ The filter finds two records with severity `ERROR`. Read both records before rel
 
 ## Build and verify the full report
 
-Follow page 979A6 to create `service log.txt` in your scratch workspace. Use the worked commands on page 979A7 to save matching records with `tee`, keep output separate from diagnostics, and capture the status before running another command. Compare your output with pages 939T, 979A7T, and 979T.
+Follow page 894 to create `service log.txt` in your scratch workspace. Use the worked commands on page 895 to save matching records with `tee`, keep output separate from diagnostics, and capture the status before running another command. Compare your output with pages 848, 896, and 899.
 
 Both missing-input pipelines print zero. In the book’s Bash example, the default pipeline returns status 0, and the pipeline with `pipefail` returns status 2. Save the diagnostic and status with the count so your notes explain what happened.
 

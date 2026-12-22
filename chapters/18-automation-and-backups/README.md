@@ -1,25 +1,32 @@
 # Chapter 18: Linux Automation, Cron, Archives, and Backups
 
-**Book:** printed page 2252 · **Competency checklist:** printed page 2662.
+Start Chapter 18 on printed page **2297**. Build the full backup project starting on **2351**. Use a disposable Ubuntu VM for Final Practice and keep your source, archives, logs, and restore directories separate.
 
-**Find it in the book** · Knowledge Check **2374A** · Final Practice **2374A3** · Answers **2374A4** · Cheat Sheet **2374B**.
+## Find your place
 
-## Verify a separate restore
+| What you want to do | Printed page |
+| --- | --- |
+| Build and test the complete backup script | 2362–2369 |
+| Take the Knowledge Check | 2421–2422 |
+| Read the Final Practice task and compare answers | 2423–2425 |
+| Download the practice files and create the lab script | 2426 |
+| Restore the manual archive and test a missing source | 2427–2428 |
+| Run cron, restore the new archive, and verify crontab cleanup | 2429–2430 |
+| Look up commands in the Cheat Sheet | 2431–2432 |
+| Compare the worked manual restore | 2433 |
+| Check your skills against the competency checklist | 2782 |
 
-Use the backup-source practice files and the chapter’s archive workflow. Restore into a new directory in your scratch workspace, then compare the restored files with their originals. Observe the chapter’s scheduled-run check separately.
+## Practice files
 
-**Companion resource:** [backup-source/](../../practice-files/backup-source/).
+Open each file, choose **Raw**, and save the plain text under its original name in the private `backup-source` folder created on page **2426**.
+
+- [notes.txt](../../practice-files/backup-source/notes.txt)
+- [settings.txt](../../practice-files/backup-source/settings.txt)
 
 ## Evidence to save
 
-- **Verify the scheduled context:** Record the account, schedule, and evidence of a scheduled run.
-
-- **Create and inspect an archive:** Identify which lab files it should contain and verify its contents.
-
-- **Demonstrate recovery:** Restore to a separate directory and compare the recovered material.
-
-## Worked check
-
-You have evidence of a completed schedule and an independent restore comparison.
+- Save the archive listings and the results of the manual and scheduled restore comparisons. Both comparisons should be silent and return `0`.
+- Record the intentional missing-source status and the separate check that confirms no finished archive exists.
+- Save the temporary cron line and the log timestamp for a fresh archive. After verifying the scheduled restore, remove only the lab entry and compare your before and after crontabs.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)

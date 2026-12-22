@@ -1,23 +1,26 @@
 # Chapter 12: Linux Networking Fundamentals
 
-**Book:** printed page 1516 · **Competency checklist:** printed page 2649.
+**Book:** printed page 1487 · **Competency checklist:** printed page 2769.
 
-**Find it in the book** · Knowledge Check **1642A** · Final Practice **1642A3** · Answers **1642A4** · Cheat Sheet **1642B**.
+| What you need | Printed pages |
+| --- | --- |
+| Check required tools and free local ports | 1570 |
+| Create the lab page and start the server | 1576–1577 |
+| Try the second loopback address | 1583–1584 |
+| Try a one-request name override and a download | 1585–1586 |
+| Take the Knowledge Check and check answers | 1616–1617, 1619–1620 |
+| Complete Final Practice | 1618 |
+| Check the route, resolver, and socket | 1621 |
+| Compare the expected failures and stop the server | 1622 |
+| Use the Chapter 12 Cheat Sheet | 1624–1625 |
+| Compare your terminal results | 1623 and 1626 |
 
-## Identify a listener
+## Trace a request in one VM
 
-Use your own VM for the chapter’s local address, routing, and TCP listener checks. Record the local destination address and port of a service you are authorized to inspect.
+Open two terminals inside the same disposable Ubuntu VM. Keep the Python server in Terminal 1 and run route, socket, and HTTP checks in Terminal 2. Use the loopback address from the book.
 
-## Evidence to save
+Record the selected route, the resolver result, the listening address and port, and the page returned by the successful request. Check that port 8081 has no listener before testing its expected refusal. Compare that TCP failure with the HTTP 404 from the server on port 8080.
 
-- **Read local addresses and routes:** Tie an address to an interface and describe the intended route.
-
-- **Interpret a listener:** Identify the local address and port and explain loopback scope.
-
-- **Test the intended path:** Record the authorized client, target, and exact application response.
-
-## Worked check
-
-You can explain why a loopback listener responds locally while a separate client cannot use that address.
+Use the book’s hostname override for one curl invocation. After stopping the server, check that its socket is gone and the original URL fails to connect.
 
 [Chapter index](../../README.md#find-your-chapter) · [Lab record](../../templates/lab-record.md)

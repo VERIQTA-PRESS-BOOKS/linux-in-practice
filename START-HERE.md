@@ -139,4 +139,4 @@ Use the copy in your workspace when an exercise asks you to change a file. The [
 
 Use an ordinary account. The starter script does not install packages, change services, or ask for administrative privileges. For storage, service, and firewall exercises, use the isolation and recovery steps in the corresponding chapter. Keep a known working access path before changing remote access.
 
-Once you can sign in, run the terminal checks, and open your practice workspace, start [Chapter 1 on printed page 169](chapters/01-foundations/README.md).
+Once you can sign in, run the terminal checks, and open your practice workspace, start [Chapter 1 on printed page 1](chapters/01-foundations/README.md).
